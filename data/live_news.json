@@ -1,130 +1,130 @@
 [
   {
-    "id": "hn-50676672",
-    "title": "Farewell",
-    "url": "https://github.com/p-e-w/heretic/issues/601",
-    "domain": "github.com",
+    "id": "hn-50684400",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "domain": "attentionshoppers.net",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 706,
-    "commentsCount": 31,
-    "publishedAt": "2026-11-28T16:44:54.574708+00:00"
+    "source": "attentionshoppers.net",
+    "score": 181,
+    "commentsCount": 28,
+    "publishedAt": "2026-11-29T06:45:25.022774+00:00"
   },
   {
-    "id": "hn-50676723",
-    "title": "Audible removes download option for purchased audiobooks",
-    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "domain": "consumerrights.wiki",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "consumerrights.wiki",
-    "score": 367,
-    "commentsCount": 66,
-    "publishedAt": "2026-11-28T16:44:54.706103+00:00"
-  },
-  {
-    "id": "hn-50676390",
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "domain": "xinyadu.github.io",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "xinyadu.github.io",
-    "score": 420,
-    "commentsCount": 64,
-    "publishedAt": "2026-11-28T16:44:54.817411+00:00"
-  },
-  {
-    "id": "hn-50678273",
-    "title": "Physics Breakthrough Simulator",
-    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-    "domain": "pages.ethanmdavidson.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "pages.ethanmdavidson.com",
-    "score": 62,
-    "commentsCount": 8,
-    "publishedAt": "2026-11-28T16:44:54.959936+00:00"
-  },
-  {
-    "id": "hn-50676752",
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "domain": "malspark.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "malspark.com",
-    "score": 121,
-    "commentsCount": 12,
-    "publishedAt": "2026-11-28T16:44:55.028986+00:00"
-  },
-  {
-    "id": "hn-50677091",
-    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "url": "https://scriptor-pro.github.io/luciole-mono/",
-    "domain": "scriptor-pro.github.io",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "scriptor-pro.github.io",
-    "score": 86,
-    "commentsCount": 23,
-    "publishedAt": "2026-11-28T16:44:55.102177+00:00"
-  },
-  {
-    "id": "hn-50677861",
-    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "domain": "github.com",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 35,
-    "commentsCount": 9,
-    "publishedAt": "2026-11-28T16:44:55.237345+00:00"
-  },
-  {
-    "id": "hn-50674218",
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "url": "https://unkernel.dev",
-    "domain": "unkernel.dev",
+    "id": "hn-50685334",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "domain": "johngustafson.net",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "unkernel.dev",
-    "score": 488,
-    "commentsCount": 53,
-    "publishedAt": "2026-11-28T16:44:55.311526+00:00"
+    "source": "johngustafson.net",
+    "score": 17,
+    "commentsCount": 2,
+    "publishedAt": "2026-11-29T06:45:25.141301+00:00"
+  },
+  {
+    "id": "hn-50641990",
+    "title": "Optimizing Rustc's next trait solver",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "domain": "donsz.nl",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "donsz.nl",
+    "score": 78,
+    "commentsCount": 2,
+    "publishedAt": "2026-11-29T06:45:25.261347+00:00"
+  },
+  {
+    "id": "hn-50682659",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "domain": "github.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 281,
+    "commentsCount": 31,
+    "publishedAt": "2026-11-29T06:45:25.382780+00:00"
+  },
+  {
+    "id": "hn-50681616",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "domain": "tinysfo.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "tinysfo.com",
+    "score": 415,
+    "commentsCount": 58,
+    "publishedAt": "2026-11-29T06:45:25.501990+00:00"
+  },
+  {
+    "id": "hn-50683972",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "domain": "adamgreenough.net",
+    "category": "Dev & Cloud",
+    "tags": [
+      "Dev & Cloud",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "adamgreenough.net",
+    "score": 56,
+    "commentsCount": 6,
+    "publishedAt": "2026-11-29T06:45:25.612180+00:00"
+  },
+  {
+    "id": "hn-50685105",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "domain": "github.com",
+    "category": "Hardware",
+    "tags": [
+      "Hardware",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 16,
+    "commentsCount": 2,
+    "publishedAt": "2026-11-29T06:45:25.721049+00:00"
+  },
+  {
+    "id": "hn-50682381",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "domain": "blog.jsbarretto.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "blog.jsbarretto.com",
+    "score": 285,
+    "commentsCount": 46,
+    "publishedAt": "2026-11-29T06:45:25.843711+00:00"
   }
 ]
