@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-11-30T20:34:16.597079+00:00
+ * Last Updated: 2026-11-30T21:02:07.206848+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 258,
-    "commentsCount": 67,
-    "publishedAt": "2026-11-30T20:34:15.747042+00:00"
+    "score": 321,
+    "commentsCount": 73,
+    "publishedAt": "2026-11-30T21:02:06.485019+00:00"
+  },
+  {
+    "id": "hn-50704996",
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+    "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+    "domain": "thehawk.in",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "thehawk.in",
+    "score": 59,
+    "commentsCount": 9,
+    "publishedAt": "2026-11-30T21:02:06.575773+00:00"
   },
   {
     "id": "hn-50698903",
@@ -31,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 666,
+    "score": 680,
     "commentsCount": 41,
-    "publishedAt": "2026-11-30T20:34:15.863982+00:00"
+    "publishedAt": "2026-11-30T21:02:06.716128+00:00"
   },
   {
     "id": "hn-50703563",
@@ -47,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "careersatdoordash.com",
-    "score": 96,
-    "commentsCount": 16,
-    "publishedAt": "2026-11-30T20:34:16.169626+00:00"
+    "score": 124,
+    "commentsCount": 17,
+    "publishedAt": "2026-11-30T21:02:06.810004+00:00"
   },
   {
     "id": "hn-50704184",
@@ -63,41 +79,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "netflixtechblog.com",
-    "score": 52,
+    "score": 66,
     "commentsCount": 13,
-    "publishedAt": "2026-11-30T20:34:16.254883+00:00"
+    "publishedAt": "2026-11-30T21:02:06.914702+00:00"
   },
   {
-    "id": "hn-50699217",
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "url": "https://weights-as-code.pages.dev/",
-    "domain": "weights-as-code.pages.dev",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "weights-as-code.pages.dev",
-    "score": 424,
-    "commentsCount": 33,
-    "publishedAt": "2026-11-30T20:34:16.368948+00:00"
-  },
-  {
-    "id": "hn-50703799",
-    "title": "A 5090 has more transistors than existed on the planet in 1972",
-    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-    "domain": "piyh.github.io",
+    "id": "hn-50705876",
+    "title": "Behringer shuts down its German development center after 37 Years",
+    "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+    "domain": "synthanatomy.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "piyh.github.io",
-    "score": 188,
-    "commentsCount": 19,
-    "publishedAt": "2026-11-30T20:34:16.443811+00:00"
+    "source": "synthanatomy.com",
+    "score": 15,
+    "commentsCount": 1,
+    "publishedAt": "2026-11-30T21:02:07.006816+00:00"
   },
   {
     "id": "hn-50704958",
@@ -111,24 +111,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "scottaaronson.blog",
-    "score": 21,
-    "commentsCount": 2,
-    "publishedAt": "2026-11-30T20:34:16.520095+00:00"
+    "score": 43,
+    "commentsCount": 5,
+    "publishedAt": "2026-11-30T21:02:07.092847+00:00"
   },
   {
-    "id": "hn-50701430",
-    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "domain": "claude.com",
-    "category": "OS",
+    "id": "hn-50705136",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "domain": "crowdgpt.net",
+    "category": "AI & ML",
     "tags": [
-      "OS",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "claude.com",
-    "score": 103,
-    "commentsCount": 8,
-    "publishedAt": "2026-11-30T20:34:16.596637+00:00"
+    "source": "crowdgpt.net",
+    "score": 30,
+    "commentsCount": 7,
+    "publishedAt": "2026-11-30T21:02:07.206474+00:00"
   }
 ];
