@@ -1,72 +1,8 @@
 [
   {
-    "id": "hn-50686688",
-    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "domain": "github.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 402,
-    "commentsCount": 48,
-    "publishedAt": "2026-11-29T16:50:58.768964+00:00"
-  },
-  {
-    "id": "hn-50687538",
-    "title": "Your family should have a shared two-factor authentication code",
-    "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-    "domain": "shkspr.mobi",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "shkspr.mobi",
-    "score": 130,
-    "commentsCount": 19,
-    "publishedAt": "2026-11-29T16:50:58.848518+00:00"
-  },
-  {
-    "id": "hn-50688934",
-    "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-    "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-    "domain": "hirundo.io",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "hirundo.io",
-    "score": 32,
-    "commentsCount": 11,
-    "publishedAt": "2026-11-29T16:50:58.926149+00:00"
-  },
-  {
-    "id": "hn-50687448",
-    "title": "Borland's DOS compilers, rebuilt from their own binaries",
-    "url": "https://github.com/abedegno/borland-reborn",
-    "domain": "github.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 102,
-    "commentsCount": 17,
-    "publishedAt": "2026-11-29T16:50:59.016861+00:00"
-  },
-  {
-    "id": "hn-50687973",
-    "title": "Google account banned due to Gemini usage",
-    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "id": "hn-50701252",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
     "domain": "twitter.com",
     "category": "Technology",
     "tags": [
@@ -75,56 +11,120 @@
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 376,
-    "commentsCount": 55,
-    "publishedAt": "2026-11-29T16:50:59.099694+00:00"
+    "score": 258,
+    "commentsCount": 67,
+    "publishedAt": "2026-11-30T20:34:15.747042+00:00"
   },
   {
-    "id": "hn-50678153",
-    "title": "Disk Utility needs loving care and attention",
-    "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-    "domain": "eclecticlight.co",
+    "id": "hn-50698903",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "domain": "github.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 666,
+    "commentsCount": 41,
+    "publishedAt": "2026-11-30T20:34:15.863982+00:00"
+  },
+  {
+    "id": "hn-50703563",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "domain": "careersatdoordash.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "careersatdoordash.com",
+    "score": 96,
+    "commentsCount": 16,
+    "publishedAt": "2026-11-30T20:34:16.169626+00:00"
+  },
+  {
+    "id": "hn-50704184",
+    "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "domain": "netflixtechblog.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "eclecticlight.co",
+    "source": "netflixtechblog.com",
+    "score": 52,
+    "commentsCount": 13,
+    "publishedAt": "2026-11-30T20:34:16.254883+00:00"
+  },
+  {
+    "id": "hn-50699217",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev/",
+    "domain": "weights-as-code.pages.dev",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "weights-as-code.pages.dev",
+    "score": 424,
+    "commentsCount": 33,
+    "publishedAt": "2026-11-30T20:34:16.368948+00:00"
+  },
+  {
+    "id": "hn-50703799",
+    "title": "A 5090 has more transistors than existed on the planet in 1972",
+    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+    "domain": "piyh.github.io",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "piyh.github.io",
+    "score": 188,
+    "commentsCount": 19,
+    "publishedAt": "2026-11-30T20:34:16.443811+00:00"
+  },
+  {
+    "id": "hn-50704958",
+    "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+    "url": "https://scottaaronson.blog/?p=10405",
+    "domain": "scottaaronson.blog",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "scottaaronson.blog",
+    "score": 21,
+    "commentsCount": 2,
+    "publishedAt": "2026-11-30T20:34:16.520095+00:00"
+  },
+  {
+    "id": "hn-50701430",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "domain": "claude.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "claude.com",
     "score": 103,
-    "commentsCount": 20,
-    "publishedAt": "2026-11-29T16:50:59.175681+00:00"
-  },
-  {
-    "id": "hn-50678242",
-    "title": "An exhaustive review of design tool hover areas",
-    "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-    "domain": "tldraw.dev",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tldraw.dev",
-    "score": 63,
-    "commentsCount": 7,
-    "publishedAt": "2026-11-29T16:50:59.260066+00:00"
-  },
-  {
-    "id": "hn-50665337",
-    "title": "The Math Behind Counter-Strike Surfing",
-    "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-    "domain": "healeycodes.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "healeycodes.com",
-    "score": 78,
-    "commentsCount": 9,
-    "publishedAt": "2026-11-29T16:50:59.338459+00:00"
+    "commentsCount": 8,
+    "publishedAt": "2026-11-30T20:34:16.596637+00:00"
   }
 ]
