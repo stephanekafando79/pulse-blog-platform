@@ -1,44 +1,44 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-11-30T21:02:07.206848+00:00
+ * Last Updated: 2026-12-02T05:05:33.164563+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50701252",
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-    "domain": "twitter.com",
-    "category": "Technology",
+    "id": "hn-50718402",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "domain": "aboutamazon.com",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "twitter.com",
-    "score": 321,
-    "commentsCount": 73,
-    "publishedAt": "2026-11-30T21:02:06.485019+00:00"
+    "source": "aboutamazon.com",
+    "score": 1197,
+    "commentsCount": 96,
+    "publishedAt": "2026-12-02T05:05:32.572847+00:00"
   },
   {
-    "id": "hn-50704996",
-    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-    "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-    "domain": "thehawk.in",
-    "category": "Technology",
+    "id": "hn-50723511",
+    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "domain": "shubs.io",
+    "category": "Cybersecurity",
     "tags": [
-      "Technology",
+      "Cybersecurity",
       "Breaking",
       "TechNews"
     ],
-    "source": "thehawk.in",
-    "score": 59,
-    "commentsCount": 9,
-    "publishedAt": "2026-11-30T21:02:06.575773+00:00"
+    "source": "shubs.io",
+    "score": 142,
+    "commentsCount": 32,
+    "publishedAt": "2026-12-02T05:05:32.656750+00:00"
   },
   {
-    "id": "hn-50698903",
-    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "url": "https://github.com/QuixiAI/nvdriver",
+    "id": "hn-50724245",
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "url": "https://github.com/Vinay-Umrethe/heretic",
     "domain": "github.com",
     "category": "OS",
     "tags": [
@@ -47,88 +47,88 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 680,
-    "commentsCount": 41,
-    "publishedAt": "2026-11-30T21:02:06.716128+00:00"
+    "score": 68,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-02T05:05:32.740906+00:00"
   },
   {
-    "id": "hn-50703563",
-    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-    "domain": "careersatdoordash.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "careersatdoordash.com",
-    "score": 124,
-    "commentsCount": 17,
-    "publishedAt": "2026-11-30T21:02:06.810004+00:00"
-  },
-  {
-    "id": "hn-50704184",
-    "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-    "domain": "netflixtechblog.com",
+    "id": "hn-50724381",
+    "title": "OpenMono: The open-source mono font",
+    "url": "https://openmono.com/",
+    "domain": "openmono.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "netflixtechblog.com",
-    "score": 66,
-    "commentsCount": 13,
-    "publishedAt": "2026-11-30T21:02:06.914702+00:00"
+    "source": "openmono.com",
+    "score": 50,
+    "commentsCount": 11,
+    "publishedAt": "2026-12-02T05:05:32.826458+00:00"
   },
   {
-    "id": "hn-50705876",
-    "title": "Behringer shuts down its German development center after 37 Years",
-    "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-    "domain": "synthanatomy.com",
+    "id": "hn-50724771",
+    "title": "TinyGo 0.45.0 Released",
+    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "domain": "github.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "synthanatomy.com",
-    "score": 15,
+    "source": "github.com",
+    "score": 23,
     "commentsCount": 1,
-    "publishedAt": "2026-11-30T21:02:07.006816+00:00"
+    "publishedAt": "2026-12-02T05:05:32.909187+00:00"
   },
   {
-    "id": "hn-50704958",
-    "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-    "url": "https://scottaaronson.blog/?p=10405",
-    "domain": "scottaaronson.blog",
+    "id": "hn-50698717",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "domain": "adventofcode.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "scottaaronson.blog",
-    "score": 43,
-    "commentsCount": 5,
-    "publishedAt": "2026-11-30T21:02:07.092847+00:00"
+    "source": "adventofcode.com",
+    "score": 444,
+    "commentsCount": 94,
+    "publishedAt": "2026-12-02T05:05:33.000712+00:00"
   },
   {
-    "id": "hn-50705136",
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "url": "https://www.crowdgpt.net/",
-    "domain": "crowdgpt.net",
+    "id": "hn-50724017",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "domain": "simonwillison.net",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "crowdgpt.net",
-    "score": 30,
-    "commentsCount": 7,
-    "publishedAt": "2026-11-30T21:02:07.206474+00:00"
+    "source": "simonwillison.net",
+    "score": 59,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-02T05:05:33.082501+00:00"
+  },
+  {
+    "id": "hn-50717444",
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "domain": "astral.sh",
+    "category": "Dev & Cloud",
+    "tags": [
+      "Dev & Cloud",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "astral.sh",
+    "score": 513,
+    "commentsCount": 38,
+    "publishedAt": "2026-12-02T05:05:33.164236+00:00"
   }
 ];
