@@ -1,8 +1,24 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-03T09:32:13.293552+00:00
+ * Last Updated: 2026-12-03T10:02:23.536396+00:00
  */
 window.PULSE_LIVE_NEWS = [
+  {
+    "id": "hn-50742477",
+    "title": "Anatomy of an AI Kill Chain",
+    "url": "https://ai-killchain.airwars.org",
+    "domain": "ai-killchain.airwars.org",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "ai-killchain.airwars.org",
+    "score": 66,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-03T10:02:22.943520+00:00"
+  },
   {
     "id": "hn-50730738",
     "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -15,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "nsa.gov",
-    "score": 2234,
-    "commentsCount": 168,
-    "publishedAt": "2026-12-03T09:32:12.454751+00:00"
+    "score": 2273,
+    "commentsCount": 170,
+    "publishedAt": "2026-12-03T10:02:23.022306+00:00"
   },
   {
     "id": "hn-50736464",
@@ -31,41 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "lists.zx2c4.com",
-    "score": 788,
+    "score": 799,
     "commentsCount": 30,
-    "publishedAt": "2026-12-03T09:32:12.565688+00:00"
-  },
-  {
-    "id": "hn-50742821",
-    "title": "Task Force Realizing AI's Promise for All Americans",
-    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-    "domain": "scsp.ai",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "scsp.ai",
-    "score": 14,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-03T09:32:12.679649+00:00"
-  },
-  {
-    "id": "hn-50742477",
-    "title": "Anatomy of an AI Kill Chain",
-    "url": "https://ai-killchain.airwars.org",
-    "domain": "ai-killchain.airwars.org",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "ai-killchain.airwars.org",
-    "score": 20,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-03T09:32:12.804262+00:00"
+    "publishedAt": "2026-12-03T10:02:23.111327+00:00"
   },
   {
     "id": "hn-50734452",
@@ -79,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "words.filippo.io",
-    "score": 891,
-    "commentsCount": 58,
-    "publishedAt": "2026-12-03T09:32:12.922385+00:00"
+    "score": 901,
+    "commentsCount": 60,
+    "publishedAt": "2026-12-03T10:02:23.241425+00:00"
   },
   {
     "id": "hn-50740535",
@@ -95,9 +79,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "ut-infraai.github.io",
-    "score": 150,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-03T09:32:13.050429+00:00"
+    "score": 159,
+    "commentsCount": 19,
+    "publishedAt": "2026-12-03T10:02:23.315478+00:00"
+  },
+  {
+    "id": "hn-50742379",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "domain": "github.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 14,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-03T10:02:23.388612+00:00"
   },
   {
     "id": "hn-50705804",
@@ -111,24 +111,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "riddle.press",
-    "score": 171,
-    "commentsCount": 33,
-    "publishedAt": "2026-12-03T09:32:13.182684+00:00"
+    "score": 178,
+    "commentsCount": 35,
+    "publishedAt": "2026-12-03T10:02:23.460625+00:00"
   },
   {
-    "id": "hn-50732864",
-    "title": "The end of freelance web development",
-    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-    "domain": "marcarea.com",
+    "id": "hn-50711763",
+    "title": "HTML esoterica – en-GB vs. en_GB",
+    "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+    "domain": "htmhell.dev",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "marcarea.com",
-    "score": 499,
-    "commentsCount": 113,
-    "publishedAt": "2026-12-03T09:32:13.293138+00:00"
+    "source": "htmhell.dev",
+    "score": 65,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-03T10:02:23.535898+00:00"
   }
 ];
