@@ -1,21 +1,5 @@
 [
   {
-    "id": "hn-50759568",
-    "title": "Got PQC?",
-    "url": "https://www.gotpqc.com",
-    "domain": "gotpqc.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "gotpqc.com",
-    "score": 172,
-    "commentsCount": 29,
-    "publishedAt": "2026-12-04T16:28:41.814804+00:00"
-  },
-  {
     "id": "hn-50762585",
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "url": "https://an.dywa.ng/ecc.html",
@@ -27,89 +11,9 @@
       "TechNews"
     ],
     "source": "an.dywa.ng",
-    "score": 21,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-04T16:28:41.933122+00:00"
-  },
-  {
-    "id": "hn-50761885",
-    "title": "Wax: A User-Friendly Syntax for WebAssembly",
-    "url": "https://tarides.com/blog/2026-11-26-wax/",
-    "domain": "tarides.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tarides.com",
-    "score": 38,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-04T16:28:42.030890+00:00"
-  },
-  {
-    "id": "hn-50746915",
-    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-    "domain": "righto.com",
-    "category": "Hardware",
-    "tags": [
-      "Hardware",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "righto.com",
-    "score": 48,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-04T16:28:42.246991+00:00"
-  },
-  {
-    "id": "hn-50758376",
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "domain": "blog.hboeck.de",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "blog.hboeck.de",
-    "score": 273,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-04T16:28:42.352625+00:00"
-  },
-  {
-    "id": "hn-50760520",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "domain": "reddit.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "reddit.com",
-    "score": 317,
-    "commentsCount": 33,
-    "publishedAt": "2026-12-04T16:28:42.450983+00:00"
-  },
-  {
-    "id": "hn-50758542",
-    "title": "An OS with no threads: The Actor Model",
-    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-    "domain": "timdbg.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "timdbg.com",
-    "score": 213,
-    "commentsCount": 34,
-    "publishedAt": "2026-12-04T16:28:42.556156+00:00"
+    "score": 78,
+    "commentsCount": 9,
+    "publishedAt": "2026-12-04T16:46:20.755671+00:00"
   },
   {
     "id": "hn-50762368",
@@ -123,8 +27,104 @@
       "TechNews"
     ],
     "source": "cleanyour.tv",
-    "score": 19,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-04T16:28:42.656227+00:00"
+    "score": 39,
+    "commentsCount": 9,
+    "publishedAt": "2026-12-04T16:46:20.827349+00:00"
+  },
+  {
+    "id": "hn-50762554",
+    "title": "HN Jobs Trends",
+    "url": "https://hnjobs.mathieularose.com/",
+    "domain": "hnjobs.mathieularose.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "hnjobs.mathieularose.com",
+    "score": 38,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-04T16:46:20.908303+00:00"
+  },
+  {
+    "id": "hn-50761885",
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "url": "https://tarides.com/blog/2026-11-26-wax/",
+    "domain": "tarides.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "tarides.com",
+    "score": 51,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-04T16:46:20.985663+00:00"
+  },
+  {
+    "id": "hn-50759568",
+    "title": "Got PQC?",
+    "url": "https://www.gotpqc.com",
+    "domain": "gotpqc.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "gotpqc.com",
+    "score": 184,
+    "commentsCount": 31,
+    "publishedAt": "2026-12-04T16:46:21.073091+00:00"
+  },
+  {
+    "id": "hn-50746915",
+    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "domain": "righto.com",
+    "category": "Hardware",
+    "tags": [
+      "Hardware",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "righto.com",
+    "score": 51,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-04T16:46:21.146503+00:00"
+  },
+  {
+    "id": "hn-50758376",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "domain": "blog.hboeck.de",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "blog.hboeck.de",
+    "score": 280,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-04T16:46:21.246510+00:00"
+  },
+  {
+    "id": "hn-50760520",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "domain": "reddit.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "reddit.com",
+    "score": 341,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-04T16:46:21.321233+00:00"
   }
 ]
