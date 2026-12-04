@@ -1,134 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-03T10:02:23.536396+00:00
+ * Last Updated: 2026-12-04T16:28:42.656630+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50742477",
-    "title": "Anatomy of an AI Kill Chain",
-    "url": "https://ai-killchain.airwars.org",
-    "domain": "ai-killchain.airwars.org",
+    "id": "hn-50759568",
+    "title": "Got PQC?",
+    "url": "https://www.gotpqc.com",
+    "domain": "gotpqc.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "gotpqc.com",
+    "score": 172,
+    "commentsCount": 29,
+    "publishedAt": "2026-12-04T16:28:41.814804+00:00"
+  },
+  {
+    "id": "hn-50762585",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "domain": "an.dywa.ng",
+    "category": "Cybersecurity",
+    "tags": [
+      "Cybersecurity",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "an.dywa.ng",
+    "score": 21,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-04T16:28:41.933122+00:00"
+  },
+  {
+    "id": "hn-50761885",
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "url": "https://tarides.com/blog/2026-11-26-wax/",
+    "domain": "tarides.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "tarides.com",
+    "score": 38,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-04T16:28:42.030890+00:00"
+  },
+  {
+    "id": "hn-50746915",
+    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "domain": "righto.com",
+    "category": "Hardware",
+    "tags": [
+      "Hardware",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "righto.com",
+    "score": 48,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-04T16:28:42.246991+00:00"
+  },
+  {
+    "id": "hn-50758376",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "domain": "blog.hboeck.de",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "blog.hboeck.de",
+    "score": 273,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-04T16:28:42.352625+00:00"
+  },
+  {
+    "id": "hn-50760520",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "domain": "reddit.com",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "ai-killchain.airwars.org",
-    "score": 66,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-03T10:02:22.943520+00:00"
+    "source": "reddit.com",
+    "score": 317,
+    "commentsCount": 33,
+    "publishedAt": "2026-12-04T16:28:42.450983+00:00"
   },
   {
-    "id": "hn-50730738",
-    "title": "NSA advises immediate transition to post-quantum cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "domain": "nsa.gov",
+    "id": "hn-50758542",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "domain": "timdbg.com",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "nsa.gov",
-    "score": 2273,
-    "commentsCount": 170,
-    "publishedAt": "2026-12-03T10:02:23.022306+00:00"
+    "source": "timdbg.com",
+    "score": 213,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-04T16:28:42.556156+00:00"
   },
   {
-    "id": "hn-50736464",
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "domain": "lists.zx2c4.com",
+    "id": "hn-50762368",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
+    "domain": "cleanyour.tv",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "lists.zx2c4.com",
-    "score": 799,
-    "commentsCount": 30,
-    "publishedAt": "2026-12-03T10:02:23.111327+00:00"
-  },
-  {
-    "id": "hn-50734452",
-    "title": "What to Make of the NSA Advisory",
-    "url": "https://words.filippo.io/nsa-advisory/",
-    "domain": "words.filippo.io",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "words.filippo.io",
-    "score": 901,
-    "commentsCount": 60,
-    "publishedAt": "2026-12-03T10:02:23.241425+00:00"
-  },
-  {
-    "id": "hn-50740535",
-    "title": "Agent harnesses need their eBPF",
-    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-    "domain": "ut-infraai.github.io",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "ut-infraai.github.io",
-    "score": 159,
-    "commentsCount": 19,
-    "publishedAt": "2026-12-03T10:02:23.315478+00:00"
-  },
-  {
-    "id": "hn-50742379",
-    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-    "domain": "github.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 14,
-    "commentsCount": 0,
-    "publishedAt": "2026-12-03T10:02:23.388612+00:00"
-  },
-  {
-    "id": "hn-50705804",
-    "title": "The E-ink Computing Challenge",
-    "url": "https://riddle.press/the-e-ink-computing-challenge/",
-    "domain": "riddle.press",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "riddle.press",
-    "score": 178,
-    "commentsCount": 35,
-    "publishedAt": "2026-12-03T10:02:23.460625+00:00"
-  },
-  {
-    "id": "hn-50711763",
-    "title": "HTML esoterica – en-GB vs. en_GB",
-    "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-    "domain": "htmhell.dev",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "htmhell.dev",
-    "score": 65,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-03T10:02:23.535898+00:00"
+    "source": "cleanyour.tv",
+    "score": 19,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-04T16:28:42.656227+00:00"
   }
 ];
