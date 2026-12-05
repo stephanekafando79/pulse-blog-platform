@@ -1,134 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-04T16:46:21.321669+00:00
+ * Last Updated: 2026-12-05T16:38:53.720752+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50762585",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
-    "domain": "an.dywa.ng",
+    "id": "hn-50772169",
+    "title": "Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "domain": "tornikeo.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "tornikeo.com",
+    "score": 739,
+    "commentsCount": 85,
+    "publishedAt": "2026-12-05T16:38:52.983824+00:00"
+  },
+  {
+    "id": "hn-50772977",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "domain": "github.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 206,
+    "commentsCount": 16,
+    "publishedAt": "2026-12-05T16:38:53.088074+00:00"
+  },
+  {
+    "id": "hn-50774635",
+    "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+    "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+    "domain": "undeadly.org",
     "category": "Cybersecurity",
     "tags": [
       "Cybersecurity",
       "Breaking",
       "TechNews"
     ],
-    "source": "an.dywa.ng",
-    "score": 78,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-04T16:46:20.755671+00:00"
+    "source": "undeadly.org",
+    "score": 20,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-05T16:38:53.199479+00:00"
   },
   {
-    "id": "hn-50762368",
-    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "url": "https://cleanyour.tv",
-    "domain": "cleanyour.tv",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "cleanyour.tv",
-    "score": 39,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-04T16:46:20.827349+00:00"
-  },
-  {
-    "id": "hn-50762554",
-    "title": "HN Jobs Trends",
-    "url": "https://hnjobs.mathieularose.com/",
-    "domain": "hnjobs.mathieularose.com",
+    "id": "hn-50771319",
+    "title": "California to require businesses to provide customers with human support",
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "domain": "calmatters.digitaldemocracy.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "hnjobs.mathieularose.com",
-    "score": 38,
+    "source": "calmatters.digitaldemocracy.org",
+    "score": 424,
+    "commentsCount": 56,
+    "publishedAt": "2026-12-05T16:38:53.305722+00:00"
+  },
+  {
+    "id": "hn-50773964",
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "domain": "cell.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "cell.com",
+    "score": 45,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-05T16:38:53.406506+00:00"
+  },
+  {
+    "id": "hn-50770970",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "domain": "consumerrights.wiki",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "consumerrights.wiki",
+    "score": 553,
+    "commentsCount": 33,
+    "publishedAt": "2026-12-05T16:38:53.515278+00:00"
+  },
+  {
+    "id": "hn-50772881",
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "domain": "vulncheck.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "vulncheck.com",
+    "score": 57,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-05T16:38:53.618439+00:00"
+  },
+  {
+    "id": "hn-50773105",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "domain": "github.com",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 41,
     "commentsCount": 8,
-    "publishedAt": "2026-12-04T16:46:20.908303+00:00"
-  },
-  {
-    "id": "hn-50761885",
-    "title": "Wax: A User-Friendly Syntax for WebAssembly",
-    "url": "https://tarides.com/blog/2026-11-26-wax/",
-    "domain": "tarides.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tarides.com",
-    "score": 51,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-04T16:46:20.985663+00:00"
-  },
-  {
-    "id": "hn-50759568",
-    "title": "Got PQC?",
-    "url": "https://www.gotpqc.com",
-    "domain": "gotpqc.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "gotpqc.com",
-    "score": 184,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-04T16:46:21.073091+00:00"
-  },
-  {
-    "id": "hn-50746915",
-    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-    "domain": "righto.com",
-    "category": "Hardware",
-    "tags": [
-      "Hardware",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "righto.com",
-    "score": 51,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-04T16:46:21.146503+00:00"
-  },
-  {
-    "id": "hn-50758376",
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "domain": "blog.hboeck.de",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "blog.hboeck.de",
-    "score": 280,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-04T16:46:21.246510+00:00"
-  },
-  {
-    "id": "hn-50760520",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "domain": "reddit.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "reddit.com",
-    "score": 341,
-    "commentsCount": 34,
-    "publishedAt": "2026-12-04T16:46:21.321233+00:00"
+    "publishedAt": "2026-12-05T16:38:53.720372+00:00"
   }
 ];
