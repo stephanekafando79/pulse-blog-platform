@@ -1,24 +1,8 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-05T16:38:53.720752+00:00
+ * Last Updated: 2026-12-05T16:56:19.292992+00:00
  */
 window.PULSE_LIVE_NEWS = [
-  {
-    "id": "hn-50772169",
-    "title": "Attention Costs $100k",
-    "url": "https://tornikeo.com/your-attention-costs-100k/",
-    "domain": "tornikeo.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tornikeo.com",
-    "score": 739,
-    "commentsCount": 85,
-    "publishedAt": "2026-12-05T16:38:52.983824+00:00"
-  },
   {
     "id": "hn-50772977",
     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
@@ -31,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 206,
-    "commentsCount": 16,
-    "publishedAt": "2026-12-05T16:38:53.088074+00:00"
+    "score": 233,
+    "commentsCount": 18,
+    "publishedAt": "2026-12-05T16:56:17.885645+00:00"
   },
   {
     "id": "hn-50774635",
@@ -47,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "undeadly.org",
-    "score": 20,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-05T16:38:53.199479+00:00"
+    "score": 35,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-05T16:56:18.047548+00:00"
   },
   {
     "id": "hn-50771319",
@@ -63,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "calmatters.digitaldemocracy.org",
-    "score": 424,
-    "commentsCount": 56,
-    "publishedAt": "2026-12-05T16:38:53.305722+00:00"
+    "score": 449,
+    "commentsCount": 59,
+    "publishedAt": "2026-12-05T16:56:18.216999+00:00"
   },
   {
     "id": "hn-50773964",
@@ -79,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "cell.com",
-    "score": 45,
-    "commentsCount": 0,
-    "publishedAt": "2026-12-05T16:38:53.406506+00:00"
+    "score": 62,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-05T16:56:18.360203+00:00"
   },
   {
     "id": "hn-50770970",
@@ -95,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "consumerrights.wiki",
-    "score": 553,
+    "score": 564,
     "commentsCount": 33,
-    "publishedAt": "2026-12-05T16:38:53.515278+00:00"
+    "publishedAt": "2026-12-05T16:56:18.742988+00:00"
   },
   {
     "id": "hn-50772881",
@@ -111,9 +95,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "vulncheck.com",
-    "score": 57,
+    "score": 65,
     "commentsCount": 5,
-    "publishedAt": "2026-12-05T16:38:53.618439+00:00"
+    "publishedAt": "2026-12-05T16:56:19.012488+00:00"
   },
   {
     "id": "hn-50773105",
@@ -127,8 +111,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 41,
+    "score": 46,
     "commentsCount": 8,
-    "publishedAt": "2026-12-05T16:38:53.720372+00:00"
+    "publishedAt": "2026-12-05T16:56:19.125155+00:00"
+  },
+  {
+    "id": "hn-50773634",
+    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+    "domain": "vpetersson.com",
+    "category": "Hardware",
+    "tags": [
+      "Hardware",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "vpetersson.com",
+    "score": 24,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-05T16:56:19.292557+00:00"
   }
 ];
