@@ -1,130 +1,130 @@
 [
   {
-    "id": "hn-50772977",
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "domain": "github.com",
-    "category": "Technology",
+    "id": "hn-50780836",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "domain": "microsoft.ai",
+    "category": "AI & ML",
     "tags": [
-      "Technology",
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "microsoft.ai",
+    "score": 135,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-06T06:51:25.362754+00:00"
+  },
+  {
+    "id": "hn-50781297",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "domain": "github.com",
+    "category": "OS",
+    "tags": [
+      "OS",
       "Breaking",
       "TechNews"
     ],
     "source": "github.com",
-    "score": 233,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-05T16:56:17.885645+00:00"
+    "score": 30,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-06T06:51:25.460452+00:00"
   },
   {
-    "id": "hn-50774635",
-    "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-    "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
-    "domain": "undeadly.org",
+    "id": "hn-50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "domain": "anthropic.com",
     "category": "Cybersecurity",
     "tags": [
       "Cybersecurity",
       "Breaking",
       "TechNews"
     ],
-    "source": "undeadly.org",
-    "score": 35,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-05T16:56:18.047548+00:00"
+    "source": "anthropic.com",
+    "score": 1045,
+    "commentsCount": 149,
+    "publishedAt": "2026-12-06T06:51:25.559157+00:00"
   },
   {
-    "id": "hn-50771319",
-    "title": "California to require businesses to provide customers with human support",
-    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-    "domain": "calmatters.digitaldemocracy.org",
+    "id": "hn-50780204",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "domain": "esa.int",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "esa.int",
+    "score": 92,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-06T06:51:25.655555+00:00"
+  },
+  {
+    "id": "hn-50779419",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "domain": "hatchery.build",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "calmatters.digitaldemocracy.org",
-    "score": 449,
-    "commentsCount": 59,
-    "publishedAt": "2026-12-05T16:56:18.216999+00:00"
+    "source": "hatchery.build",
+    "score": 244,
+    "commentsCount": 44,
+    "publishedAt": "2026-12-06T06:51:25.757831+00:00"
   },
   {
-    "id": "hn-50773964",
-    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-    "domain": "cell.com",
+    "id": "hn-50778976",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "domain": "oleksgorpynich.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "cell.com",
-    "score": 62,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-05T16:56:18.360203+00:00"
+    "source": "oleksgorpynich.com",
+    "score": 143,
+    "commentsCount": 19,
+    "publishedAt": "2026-12-06T06:51:25.853946+00:00"
   },
   {
-    "id": "hn-50770970",
-    "title": "Google Play Integrity locks out alternative operating systems",
-    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-    "domain": "consumerrights.wiki",
+    "id": "hn-50780145",
+    "title": "Open Music Theory",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "domain": "viva.pressbooks.pub",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "consumerrights.wiki",
-    "score": 564,
-    "commentsCount": 33,
-    "publishedAt": "2026-12-05T16:56:18.742988+00:00"
+    "source": "viva.pressbooks.pub",
+    "score": 102,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-06T06:51:25.964826+00:00"
   },
   {
-    "id": "hn-50772881",
-    "title": "OpenEMR Electronic Health Record Platform Under Siege",
-    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-    "domain": "vulncheck.com",
+    "id": "hn-50778049",
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://www.openbridge.no",
+    "domain": "openbridge.no",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "vulncheck.com",
-    "score": 65,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-05T16:56:19.012488+00:00"
-  },
-  {
-    "id": "hn-50773105",
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "url": "https://github.com/openai/mcpfs",
-    "domain": "github.com",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 46,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-05T16:56:19.125155+00:00"
-  },
-  {
-    "id": "hn-50773634",
-    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-    "domain": "vpetersson.com",
-    "category": "Hardware",
-    "tags": [
-      "Hardware",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "vpetersson.com",
-    "score": 24,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-05T16:56:19.292557+00:00"
+    "source": "openbridge.no",
+    "score": 262,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-06T06:51:26.059900+00:00"
   }
 ]
