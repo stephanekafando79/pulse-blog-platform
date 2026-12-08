@@ -1,24 +1,8 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-08T19:50:48.686521+00:00
+ * Last Updated: 2026-12-08T20:09:41.705534+00:00
  */
 window.PULSE_LIVE_NEWS = [
-  {
-    "id": "hn-50812001",
-    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-    "domain": "inkl.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "inkl.com",
-    "score": 473,
-    "commentsCount": 27,
-    "publishedAt": "2026-12-08T19:50:47.572878+00:00"
-  },
   {
     "id": "hn-50810966",
     "title": "Nano Banana 3",
@@ -31,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.google",
-    "score": 492,
-    "commentsCount": 49,
-    "publishedAt": "2026-12-08T19:50:47.813613+00:00"
+    "score": 526,
+    "commentsCount": 53,
+    "publishedAt": "2026-12-08T20:09:40.853403+00:00"
   },
   {
     "id": "hn-50807594",
@@ -47,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "discuss.hashicorp.com",
-    "score": 702,
+    "score": 705,
     "commentsCount": 39,
-    "publishedAt": "2026-12-08T19:50:47.965767+00:00"
+    "publishedAt": "2026-12-08T20:09:40.974392+00:00"
   },
   {
     "id": "hn-50809071",
@@ -63,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "lesswrong.com",
-    "score": 416,
+    "score": 433,
     "commentsCount": 34,
-    "publishedAt": "2026-12-08T19:50:48.122107+00:00"
+    "publishedAt": "2026-12-08T20:09:41.092122+00:00"
   },
   {
     "id": "hn-50810899",
@@ -79,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "openrouter.ai",
-    "score": 131,
+    "score": 143,
     "commentsCount": 15,
-    "publishedAt": "2026-12-08T19:50:48.273689+00:00"
+    "publishedAt": "2026-12-08T20:09:41.232546+00:00"
   },
   {
     "id": "hn-50811663",
@@ -95,25 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.github.com",
-    "score": 64,
-    "commentsCount": 11,
-    "publishedAt": "2026-12-08T19:50:48.409037+00:00"
-  },
-  {
-    "id": "hn-50809372",
-    "title": "Updates to R2 Pricing in 2027",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-    "domain": "developers.cloudflare.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "developers.cloudflare.com",
-    "score": 159,
-    "commentsCount": 25,
-    "publishedAt": "2026-12-08T19:50:48.552238+00:00"
+    "score": 76,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-08T20:09:41.349850+00:00"
   },
   {
     "id": "hn-50813095",
@@ -127,8 +95,40 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "nianticspatial.com",
-    "score": 17,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-08T19:50:48.686090+00:00"
+    "score": 34,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-08T20:09:41.473192+00:00"
+  },
+  {
+    "id": "hn-50809372",
+    "title": "Updates to R2 Pricing in 2027",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+    "domain": "developers.cloudflare.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "developers.cloudflare.com",
+    "score": 168,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-08T20:09:41.589951+00:00"
+  },
+  {
+    "id": "hn-50813038",
+    "title": "Why I worry about superhuman AI persuasion",
+    "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+    "domain": "newsletter.forethought.org",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "newsletter.forethought.org",
+    "score": 23,
+    "commentsCount": 14,
+    "publishedAt": "2026-12-08T20:09:41.704679+00:00"
   }
 ];
