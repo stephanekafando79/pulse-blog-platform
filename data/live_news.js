@@ -1,118 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-07T21:36:46.147368+00:00
+ * Last Updated: 2026-12-08T19:50:48.686521+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50800677",
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "domain": "openwall.com",
+    "id": "hn-50812001",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+    "domain": "inkl.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "inkl.com",
+    "score": 473,
+    "commentsCount": 27,
+    "publishedAt": "2026-12-08T19:50:47.572878+00:00"
+  },
+  {
+    "id": "hn-50810966",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "domain": "blog.google",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "blog.google",
+    "score": 492,
+    "commentsCount": 49,
+    "publishedAt": "2026-12-08T19:50:47.813613+00:00"
+  },
+  {
+    "id": "hn-50807594",
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "domain": "discuss.hashicorp.com",
+    "category": "Cybersecurity",
+    "tags": [
+      "Cybersecurity",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "discuss.hashicorp.com",
+    "score": 702,
+    "commentsCount": 39,
+    "publishedAt": "2026-12-08T19:50:47.965767+00:00"
+  },
+  {
+    "id": "hn-50809071",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "domain": "lesswrong.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "lesswrong.com",
+    "score": 416,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-08T19:50:48.122107+00:00"
+  },
+  {
+    "id": "hn-50810899",
+    "title": "State of AI 2026 by OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "domain": "openrouter.ai",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "openrouter.ai",
+    "score": 131,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-08T19:50:48.273689+00:00"
+  },
+  {
+    "id": "hn-50811663",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "domain": "blog.github.com",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "openwall.com",
-    "score": 68,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-07T21:36:45.069949+00:00"
+    "source": "blog.github.com",
+    "score": 64,
+    "commentsCount": 11,
+    "publishedAt": "2026-12-08T19:50:48.409037+00:00"
   },
   {
-    "id": "hn-50799662",
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "domain": "cohere.com",
+    "id": "hn-50809372",
+    "title": "Updates to R2 Pricing in 2027",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+    "domain": "developers.cloudflare.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "cohere.com",
-    "score": 107,
-    "commentsCount": 16,
-    "publishedAt": "2026-12-07T21:36:45.263242+00:00"
+    "source": "developers.cloudflare.com",
+    "score": 159,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-08T19:50:48.552238+00:00"
   },
   {
-    "id": "hn-50797510",
-    "title": "They are vibecoding in the field",
-    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-    "domain": "fig.blue",
+    "id": "hn-50813095",
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "domain": "nianticspatial.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "fig.blue",
-    "score": 301,
-    "commentsCount": 39,
-    "publishedAt": "2026-12-07T21:36:45.407500+00:00"
-  },
-  {
-    "id": "hn-50799396",
-    "title": "Disruption with GitHub Actions",
-    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-    "domain": "githubstatus.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "githubstatus.com",
-    "score": 69,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-07T21:36:45.535633+00:00"
-  },
-  {
-    "id": "hn-50797321",
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-    "domain": "vox.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "vox.com",
-    "score": 174,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-07T21:36:45.741470+00:00"
-  },
-  {
-    "id": "hn-50744488",
-    "title": "Xbox CLI",
-    "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-    "domain": "github.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 100,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-07T21:36:46.019100+00:00"
-  },
-  {
-    "id": "hn-50797440",
-    "title": "GitHub needs collective moderation primitives",
-    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-    "domain": "blog.yossarian.net",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "blog.yossarian.net",
-    "score": 152,
-    "commentsCount": 24,
-    "publishedAt": "2026-12-07T21:36:46.146961+00:00"
+    "source": "nianticspatial.com",
+    "score": 17,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-08T19:50:48.686090+00:00"
   }
 ];
