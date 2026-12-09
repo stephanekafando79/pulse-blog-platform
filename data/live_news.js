@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-09T22:50:24.023080+00:00
+ * Last Updated: 2026-12-09T23:16:03.662209+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "soghoian.net",
-    "score": 548,
+    "score": 583,
     "commentsCount": 32,
-    "publishedAt": "2026-12-09T22:50:23.205899+00:00"
+    "publishedAt": "2026-12-09T23:16:02.878955+00:00"
   },
   {
     "id": "hn-50829167",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "olo-desktop.com",
-    "score": 85,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-09T22:50:23.389652+00:00"
+    "score": 111,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-09T23:16:02.993593+00:00"
   },
   {
     "id": "hn-50828982",
@@ -47,25 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "oaklandside.org",
-    "score": 88,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-09T22:50:23.562038+00:00"
-  },
-  {
-    "id": "hn-50829626",
-    "title": "Last Boring Slide",
-    "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-    "domain": "claude.ai",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "claude.ai",
-    "score": 31,
-    "commentsCount": 17,
-    "publishedAt": "2026-12-09T22:50:23.659555+00:00"
+    "score": 139,
+    "commentsCount": 19,
+    "publishedAt": "2026-12-09T23:16:03.104432+00:00"
   },
   {
     "id": "hn-50825254",
@@ -79,9 +63,41 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "discuss.hashicorp.com",
-    "score": 332,
+    "score": 349,
+    "commentsCount": 30,
+    "publishedAt": "2026-12-09T23:16:03.218812+00:00"
+  },
+  {
+    "id": "hn-50828791",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "domain": "openai.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "openai.com",
+    "score": 83,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-09T23:16:03.328937+00:00"
+  },
+  {
+    "id": "hn-50829626",
+    "title": "Last Boring Slide",
+    "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+    "domain": "claude.ai",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "claude.ai",
+    "score": 60,
     "commentsCount": 29,
-    "publishedAt": "2026-12-09T22:50:23.746107+00:00"
+    "publishedAt": "2026-12-09T23:16:03.435682+00:00"
   },
   {
     "id": "hn-50823377",
@@ -95,40 +111,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "weightspacelabs.ai",
-    "score": 444,
+    "score": 452,
     "commentsCount": 47,
-    "publishedAt": "2026-12-09T22:50:23.838307+00:00"
+    "publishedAt": "2026-12-09T23:16:03.551660+00:00"
   },
   {
-    "id": "hn-50827147",
-    "title": "GPUI Has Its Own Repository",
-    "url": "https://zed.dev/blog/gpui-own-repository",
-    "domain": "zed.dev",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "zed.dev",
-    "score": 88,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-09T22:50:23.920985+00:00"
-  },
-  {
-    "id": "hn-50826406",
-    "title": "Proofs for Free",
-    "url": "https://elm-lang.org/news/proofs-for-free",
-    "domain": "elm-lang.org",
+    "id": "hn-50827884",
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "domain": "theregister.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "elm-lang.org",
-    "score": 136,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-09T22:50:24.022759+00:00"
+    "source": "theregister.com",
+    "score": 276,
+    "commentsCount": 18,
+    "publishedAt": "2026-12-09T23:16:03.661803+00:00"
   }
 ];
