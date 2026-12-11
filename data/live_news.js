@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-11T00:47:29.896896+00:00
+ * Last Updated: 2026-12-11T01:20:17.388789+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.dera.page",
-    "score": 357,
-    "commentsCount": 56,
-    "publishedAt": "2026-12-11T00:47:29.261788+00:00"
+    "score": 380,
+    "commentsCount": 60,
+    "publishedAt": "2026-12-11T01:20:16.570024+00:00"
   },
   {
     "id": "hn-50823234",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "thanosapollo.org",
-    "score": 80,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-11T00:47:29.351702+00:00"
+    "score": 96,
+    "commentsCount": 23,
+    "publishedAt": "2026-12-11T01:20:16.666398+00:00"
   },
   {
     "id": "hn-50844197",
@@ -47,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "jetgirl.art",
-    "score": 145,
-    "commentsCount": 69,
-    "publishedAt": "2026-12-11T00:47:29.441296+00:00"
+    "score": 168,
+    "commentsCount": 75,
+    "publishedAt": "2026-12-11T01:20:16.813311+00:00"
   },
   {
     "id": "hn-50841026",
@@ -63,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.google",
-    "score": 404,
-    "commentsCount": 46,
-    "publishedAt": "2026-12-11T00:47:29.534170+00:00"
+    "score": 410,
+    "commentsCount": 50,
+    "publishedAt": "2026-12-11T01:20:16.938955+00:00"
   },
   {
     "id": "hn-50843521",
@@ -79,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "nickalexander.org",
-    "score": 289,
-    "commentsCount": 39,
-    "publishedAt": "2026-12-11T00:47:29.631779+00:00"
+    "score": 316,
+    "commentsCount": 40,
+    "publishedAt": "2026-12-11T01:20:17.052881+00:00"
   },
   {
     "id": "hn-50842081",
@@ -95,9 +95,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "ff.bio",
-    "score": 230,
-    "commentsCount": 29,
-    "publishedAt": "2026-12-11T00:47:29.721843+00:00"
+    "score": 265,
+    "commentsCount": 32,
+    "publishedAt": "2026-12-11T01:20:17.162138+00:00"
   },
   {
     "id": "hn-50846306",
@@ -111,9 +111,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "binary.ninja",
-    "score": 26,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-11T00:47:29.810370+00:00"
+    "score": 40,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-11T01:20:17.279280+00:00"
   },
   {
     "id": "hn-50843876",
@@ -127,8 +127,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "robimoller.com",
-    "score": 132,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-11T00:47:29.896401+00:00"
+    "score": 138,
+    "commentsCount": 24,
+    "publishedAt": "2026-12-11T01:20:17.388388+00:00"
   }
 ];
