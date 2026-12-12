@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-12T23:27:01.679050+00:00
+ * Last Updated: 2026-12-12T23:53:43.395403+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "science.caseyhandmer.com",
-    "score": 160,
-    "commentsCount": 22,
-    "publishedAt": "2026-12-12T23:27:00.315238+00:00"
+    "score": 186,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-12T23:53:42.621211+00:00"
   },
   {
     "id": "hn-50867875",
@@ -31,9 +31,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 435,
-    "commentsCount": 44,
-    "publishedAt": "2026-12-12T23:27:00.446672+00:00"
+    "score": 451,
+    "commentsCount": 45,
+    "publishedAt": "2026-12-12T23:53:42.744084+00:00"
+  },
+  {
+    "id": "hn-50870672",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "domain": "math.mit.edu",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "math.mit.edu",
+    "score": 31,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-12T23:53:42.833862+00:00"
   },
   {
     "id": "hn-50869674",
@@ -47,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "tunbury.org",
-    "score": 50,
+    "score": 59,
     "commentsCount": 0,
-    "publishedAt": "2026-12-12T23:27:00.583962+00:00"
+    "publishedAt": "2026-12-12T23:53:42.922863+00:00"
   },
   {
     "id": "hn-50867196",
@@ -63,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 234,
+    "score": 246,
     "commentsCount": 24,
-    "publishedAt": "2026-12-12T23:27:00.726968+00:00"
+    "publishedAt": "2026-12-12T23:53:43.049369+00:00"
   },
   {
     "id": "hn-50867581",
@@ -79,9 +95,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "openwall.com",
-    "score": 243,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-12T23:27:00.919873+00:00"
+    "score": 255,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-12T23:53:43.174257+00:00"
+  },
+  {
+    "id": "hn-50870982",
+    "title": "Why JRR Tolkien never goes out of date",
+    "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+    "domain": "economist.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "economist.com",
+    "score": 11,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-12T23:53:43.269123+00:00"
   },
   {
     "id": "hn-50861722",
@@ -95,40 +127,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "bbc.co.uk",
-    "score": 111,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-12T23:27:01.157729+00:00"
-  },
-  {
-    "id": "hn-50842627",
-    "title": "A Brain Tumor Patient's Journey",
-    "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-    "domain": "denizcemonduygu.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "denizcemonduygu.com",
-    "score": 52,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-12T23:27:01.318087+00:00"
-  },
-  {
-    "id": "hn-50867211",
-    "title": "Critical security update in Home Assistant 2026.12.2",
-    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-    "domain": "home-assistant.io",
-    "category": "Cybersecurity",
-    "tags": [
-      "Cybersecurity",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "home-assistant.io",
-    "score": 128,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-12T23:27:01.678803+00:00"
+    "score": 126,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-12T23:53:43.395044+00:00"
   }
 ];
