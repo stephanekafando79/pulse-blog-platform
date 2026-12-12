@@ -1,134 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-11T01:20:17.388789+00:00
+ * Last Updated: 2026-12-12T00:54:20.996888+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50843712",
-    "title": "GitLab pushes a prompt injection to every instance",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "domain": "blog.dera.page",
-    "category": "Technology",
+    "id": "hn-50857431",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "domain": "openai.com",
+    "category": "AI & ML",
     "tags": [
-      "Technology",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "blog.dera.page",
-    "score": 380,
-    "commentsCount": 60,
-    "publishedAt": "2026-12-11T01:20:16.570024+00:00"
+    "source": "openai.com",
+    "score": 1052,
+    "commentsCount": 131,
+    "publishedAt": "2026-12-12T00:54:20.458891+00:00"
   },
   {
-    "id": "hn-50823234",
-    "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-    "url": "https://thanosapollo.org/posts/romacs-intro/",
-    "domain": "thanosapollo.org",
-    "category": "Technology",
+    "id": "hn-50860580",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "domain": "github.com",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "thanosapollo.org",
-    "score": 96,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-11T01:20:16.666398+00:00"
+    "source": "github.com",
+    "score": 73,
+    "commentsCount": 7,
+    "publishedAt": "2026-12-12T00:54:20.535480+00:00"
   },
   {
-    "id": "hn-50844197",
-    "title": "Bring back netbooks please",
-    "url": "https://jetgirl.art/bring-back-netbooks-please/",
-    "domain": "jetgirl.art",
+    "id": "hn-50859578",
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "domain": "portablemarkdown.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "jetgirl.art",
-    "score": 168,
-    "commentsCount": 75,
-    "publishedAt": "2026-12-11T01:20:16.813311+00:00"
+    "source": "portablemarkdown.com",
+    "score": 167,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-12T00:54:20.608238+00:00"
   },
   {
-    "id": "hn-50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "domain": "blog.google",
+    "id": "hn-50838363",
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "domain": "simedw.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "blog.google",
-    "score": 410,
-    "commentsCount": 50,
-    "publishedAt": "2026-12-11T01:20:16.938955+00:00"
+    "source": "simedw.com",
+    "score": 65,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-12T00:54:20.691725+00:00"
   },
   {
-    "id": "hn-50843521",
-    "title": "Attention really is all you need",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "domain": "nickalexander.org",
-    "category": "Technology",
+    "id": "hn-50860362",
+    "title": "PostHog got attacked and what we're doing about it",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "domain": "posthog.com",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "nickalexander.org",
-    "score": 316,
-    "commentsCount": 40,
-    "publishedAt": "2026-12-11T01:20:17.052881+00:00"
+    "source": "posthog.com",
+    "score": 69,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-12T00:54:20.775199+00:00"
   },
   {
-    "id": "hn-50842081",
-    "title": "Evangelion UI",
-    "url": "https://www.ff.bio/ui/evangelion",
-    "domain": "ff.bio",
+    "id": "hn-50857365",
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "domain": "jank-lang.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "ff.bio",
-    "score": 265,
-    "commentsCount": 32,
-    "publishedAt": "2026-12-11T01:20:17.162138+00:00"
+    "source": "jank-lang.org",
+    "score": 275,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-12T00:54:20.843741+00:00"
   },
   {
-    "id": "hn-50846306",
-    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-    "domain": "binary.ninja",
+    "id": "hn-50859662",
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "domain": "moreisdifferent.blog",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "binary.ninja",
-    "score": 40,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-11T01:20:17.279280+00:00"
+    "source": "moreisdifferent.blog",
+    "score": 79,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-12T00:54:20.918240+00:00"
   },
   {
-    "id": "hn-50843876",
-    "title": "Visualizing code helps a lot",
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "domain": "robimoller.com",
-    "category": "Technology",
+    "id": "hn-50850418",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "domain": "openface.co",
+    "category": "AI & ML",
     "tags": [
-      "Technology",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "robimoller.com",
-    "score": 138,
-    "commentsCount": 24,
-    "publishedAt": "2026-12-11T01:20:17.388388+00:00"
+    "source": "openface.co",
+    "score": 858,
+    "commentsCount": 38,
+    "publishedAt": "2026-12-12T00:54:20.996382+00:00"
   }
 ];
