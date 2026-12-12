@@ -1,6 +1,6 @@
 /**
  * Pulse Auto-Generated Daily Articles
- * Last Updated: 2026-12-12T00:54:21.003479+00:00
+ * Last Updated: 2026-12-12T23:27:01.684247+00:00
  */
 window.PULSE_DAILY_ARTICLES = [
   {
@@ -28,10 +28,10 @@ window.PULSE_DAILY_ARTICLES = [
       "bio": "Threat Intelligence Researcher. Nation-state adversary emulation, ransomware kill-chains & EDR evasion.",
       "badge": "Threat Intel Lead"
     },
-    "publishedAt": "2026-12-12T00:54:20.999824+00:00",
+    "publishedAt": "2026-12-12T23:27:01.681065+00:00",
     "readTime": "3 min read",
-    "likes": 48,
-    "views": 479,
+    "likes": 60,
+    "views": 349,
     "featured": true,
     "isDaily": true,
     "comments": [
@@ -46,8 +46,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "Cybersecurity Lead"
         },
         "text": "Spot on, Zaid. In recent incident responses, we noticed threat actors executing memory injection via signed Windows binaries using DLL side-loading. Hash checking was useless.",
-        "createdAt": "2026-12-12T00:54:20.999787+00:00",
-        "likes": 12
+        "createdAt": "2026-12-12T23:27:01.681036+00:00",
+        "likes": 22
       },
       {
         "id": "c-auto-2026-12-12-2",
@@ -60,8 +60,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "OS Architect"
         },
         "text": "On Linux, eBPF probes attached to `sys_enter_execve` allow you to inspect the entire argv array and parent process context in real time before the thread is scheduled.",
-        "createdAt": "2026-12-12T00:54:20.999804+00:00",
-        "likes": 34
+        "createdAt": "2026-12-12T23:27:01.681051+00:00",
+        "likes": 38
       },
       {
         "id": "c-auto-2026-12-12-3",
@@ -74,8 +74,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "SRE & DevOps"
         },
         "text": "Adding immutable container root filesystems with `readOnlyRootFilesystem: true` in Kubernetes manifests mitigates 95% of LOLBin staging.",
-        "createdAt": "2026-12-12T00:54:20.999809+00:00",
-        "likes": 20
+        "createdAt": "2026-12-12T23:27:01.681054+00:00",
+        "likes": 34
       }
     ]
   },
