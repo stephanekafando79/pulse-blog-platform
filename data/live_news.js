@@ -1,118 +1,118 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-13T12:47:19.555951+00:00
+ * Last Updated: 2026-12-13T23:16:29.496381+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50873078",
-    "title": "Memory safe C and C++, checked at compile time",
-    "url": "https://safe-c-project.github.io/",
-    "domain": "safe-c-project.github.io",
-    "category": "Technology",
+    "id": "hn-50880229",
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "domain": "gravitylinux.org",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "safe-c-project.github.io",
-    "score": 210,
-    "commentsCount": 37,
-    "publishedAt": "2026-12-13T12:47:18.660391+00:00"
+    "source": "gravitylinux.org",
+    "score": 251,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-13T23:16:28.482087+00:00"
   },
   {
-    "id": "hn-50874752",
-    "title": "Disappearing White Christmas",
-    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-    "domain": "adriankrebs.ch",
-    "category": "APPs",
+    "id": "hn-50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "domain": "sid.ai",
+    "category": "AI & ML",
     "tags": [
-      "APPs",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "adriankrebs.ch",
-    "score": 34,
-    "commentsCount": 13,
-    "publishedAt": "2026-12-13T12:47:18.799304+00:00"
+    "source": "sid.ai",
+    "score": 280,
+    "commentsCount": 45,
+    "publishedAt": "2026-12-13T23:16:28.554100+00:00"
   },
   {
-    "id": "hn-50870018",
-    "title": "I found re-used images in Alzheimer's papers",
-    "url": "https://science.caseyhandmer.com/alzheimers/",
-    "domain": "science.caseyhandmer.com",
-    "category": "Technology",
+    "id": "hn-50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "domain": "mlq.ai",
+    "category": "AI & ML",
     "tags": [
-      "Technology",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "science.caseyhandmer.com",
-    "score": 574,
-    "commentsCount": 50,
-    "publishedAt": "2026-12-13T12:47:18.951764+00:00"
+    "source": "mlq.ai",
+    "score": 317,
+    "commentsCount": 29,
+    "publishedAt": "2026-12-13T23:16:28.628862+00:00"
   },
   {
-    "id": "hn-50870672",
-    "title": "The extended Riemann hypothesis",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "domain": "math.mit.edu",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "math.mit.edu",
-    "score": 397,
-    "commentsCount": 26,
-    "publishedAt": "2026-12-13T12:47:19.137303+00:00"
-  },
-  {
-    "id": "hn-50875205",
-    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "domain": "kaust.edu.sa",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "kaust.edu.sa",
-    "score": 15,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-13T12:47:19.272105+00:00"
-  },
-  {
-    "id": "hn-50805616",
-    "title": "The CertiRocq Verified Compiler",
-    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-    "domain": "zoep.github.io",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "zoep.github.io",
-    "score": 27,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-13T12:47:19.408561+00:00"
-  },
-  {
-    "id": "hn-50867875",
-    "title": "The abc conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "id": "hn-50881180",
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
     "domain": "github.com",
-    "category": "Technology",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
     "source": "github.com",
-    "score": 576,
-    "commentsCount": 51,
-    "publishedAt": "2026-12-13T12:47:19.555682+00:00"
+    "score": 58,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-13T23:16:29.050742+00:00"
+  },
+  {
+    "id": "hn-50882583",
+    "title": "Kaiser nurses set to strike over AI",
+    "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+    "domain": "fox40.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "fox40.com",
+    "score": 9,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-13T23:16:29.230601+00:00"
+  },
+  {
+    "id": "hn-50839932",
+    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "domain": "thedrive.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "thedrive.com",
+    "score": 172,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-13T23:16:29.358670+00:00"
+  },
+  {
+    "id": "hn-50851402",
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "domain": "arstechnica.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "arstechnica.com",
+    "score": 29,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-13T23:16:29.496018+00:00"
   }
 ];
