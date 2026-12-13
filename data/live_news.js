@@ -1,8 +1,40 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-12T23:53:43.395403+00:00
+ * Last Updated: 2026-12-13T12:47:19.555951+00:00
  */
 window.PULSE_LIVE_NEWS = [
+  {
+    "id": "hn-50873078",
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "domain": "safe-c-project.github.io",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "safe-c-project.github.io",
+    "score": 210,
+    "commentsCount": 37,
+    "publishedAt": "2026-12-13T12:47:18.660391+00:00"
+  },
+  {
+    "id": "hn-50874752",
+    "title": "Disappearing White Christmas",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "domain": "adriankrebs.ch",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "adriankrebs.ch",
+    "score": 34,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-13T12:47:18.799304+00:00"
+  },
   {
     "id": "hn-50870018",
     "title": "I found re-used images in Alzheimer's papers",
@@ -15,9 +47,57 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "science.caseyhandmer.com",
-    "score": 186,
-    "commentsCount": 25,
-    "publishedAt": "2026-12-12T23:53:42.621211+00:00"
+    "score": 574,
+    "commentsCount": 50,
+    "publishedAt": "2026-12-13T12:47:18.951764+00:00"
+  },
+  {
+    "id": "hn-50870672",
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "domain": "math.mit.edu",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "math.mit.edu",
+    "score": 397,
+    "commentsCount": 26,
+    "publishedAt": "2026-12-13T12:47:19.137303+00:00"
+  },
+  {
+    "id": "hn-50875205",
+    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "domain": "kaust.edu.sa",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "kaust.edu.sa",
+    "score": 15,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-13T12:47:19.272105+00:00"
+  },
+  {
+    "id": "hn-50805616",
+    "title": "The CertiRocq Verified Compiler",
+    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+    "domain": "zoep.github.io",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "zoep.github.io",
+    "score": 27,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-13T12:47:19.408561+00:00"
   },
   {
     "id": "hn-50867875",
@@ -31,104 +111,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 451,
-    "commentsCount": 45,
-    "publishedAt": "2026-12-12T23:53:42.744084+00:00"
-  },
-  {
-    "id": "hn-50870672",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "domain": "math.mit.edu",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "math.mit.edu",
-    "score": 31,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-12T23:53:42.833862+00:00"
-  },
-  {
-    "id": "hn-50869674",
-    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-    "domain": "tunbury.org",
-    "category": "Hardware",
-    "tags": [
-      "Hardware",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tunbury.org",
-    "score": 59,
-    "commentsCount": 0,
-    "publishedAt": "2026-12-12T23:53:42.922863+00:00"
-  },
-  {
-    "id": "hn-50867196",
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "url": "https://github.com/McFredward/TableTop-Beamer",
-    "domain": "github.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 246,
-    "commentsCount": 24,
-    "publishedAt": "2026-12-12T23:53:43.049369+00:00"
-  },
-  {
-    "id": "hn-50867581",
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "domain": "openwall.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "openwall.com",
-    "score": 255,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-12T23:53:43.174257+00:00"
-  },
-  {
-    "id": "hn-50870982",
-    "title": "Why JRR Tolkien never goes out of date",
-    "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-    "domain": "economist.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "economist.com",
-    "score": 11,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-12T23:53:43.269123+00:00"
-  },
-  {
-    "id": "hn-50861722",
-    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-    "domain": "bbc.co.uk",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "bbc.co.uk",
-    "score": 126,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-12T23:53:43.395044+00:00"
+    "score": 576,
+    "commentsCount": 51,
+    "publishedAt": "2026-12-13T12:47:19.555682+00:00"
   }
 ];
