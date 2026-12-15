@@ -1,118 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-13T23:37:51.985507+00:00
+ * Last Updated: 2026-12-15T04:09:03.839442+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50880229",
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "url": "https://gravitylinux.org/blog/m4-release/",
-    "domain": "gravitylinux.org",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "gravitylinux.org",
-    "score": 270,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-13T23:37:51.342560+00:00"
-  },
-  {
-    "id": "hn-50881180",
-    "title": "Native macOS on OnePlus Pad 2 Pro",
-    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-    "domain": "github.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 70,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-13T23:37:51.518611+00:00"
-  },
-  {
-    "id": "hn-50851402",
-    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-    "domain": "arstechnica.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "arstechnica.com",
-    "score": 42,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-13T23:37:51.623480+00:00"
-  },
-  {
-    "id": "hn-50839932",
-    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-    "domain": "thedrive.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "thedrive.com",
-    "score": 186,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-13T23:37:51.716418+00:00"
-  },
-  {
-    "id": "hn-50879762",
-    "title": "Google Fi adds Verizon as a second 5G network",
-    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-    "domain": "blog.google",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "blog.google",
-    "score": 137,
-    "commentsCount": 19,
-    "publishedAt": "2026-12-13T23:37:51.808787+00:00"
-  },
-  {
-    "id": "hn-50876802",
-    "title": "First steps on a new server",
-    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "domain": "david.alvarezrosa.com",
-    "category": "Dev & Cloud",
-    "tags": [
-      "Dev & Cloud",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "david.alvarezrosa.com",
-    "score": 355,
-    "commentsCount": 67,
-    "publishedAt": "2026-12-13T23:37:51.901085+00:00"
-  },
-  {
-    "id": "hn-50879862",
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "domain": "sid.ai",
+    "id": "hn-50899404",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "domain": "simonwillison.net",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "sid.ai",
-    "score": 293,
-    "commentsCount": 46,
-    "publishedAt": "2026-12-13T23:37:51.985014+00:00"
+    "source": "simonwillison.net",
+    "score": 263,
+    "commentsCount": 37,
+    "publishedAt": "2026-12-15T04:09:02.975752+00:00"
+  },
+  {
+    "id": "hn-50895017",
+    "title": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "domain": "openai.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "openai.com",
+    "score": 1176,
+    "commentsCount": 355,
+    "publishedAt": "2026-12-15T04:09:03.131656+00:00"
+  },
+  {
+    "id": "hn-50889013",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "domain": "api-docs.deepseek.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "api-docs.deepseek.com",
+    "score": 1964,
+    "commentsCount": 126,
+    "publishedAt": "2026-12-15T04:09:03.275850+00:00"
+  },
+  {
+    "id": "hn-50854178",
+    "title": "How to get P-384 certificates from Let's Encrypt",
+    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "domain": "sslboard.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "sslboard.com",
+    "score": 21,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-15T04:09:03.394289+00:00"
+  },
+  {
+    "id": "hn-50899849",
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "domain": "haiku-os.org",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "haiku-os.org",
+    "score": 37,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-15T04:09:03.522122+00:00"
+  },
+  {
+    "id": "hn-50895419",
+    "title": "Technical Review at Oxide",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "domain": "rfd.shared.oxide.computer",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "rfd.shared.oxide.computer",
+    "score": 249,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-15T04:09:03.638274+00:00"
+  },
+  {
+    "id": "hn-50896804",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "domain": "github.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 227,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-15T04:09:03.736404+00:00"
+  },
+  {
+    "id": "hn-50897197",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "domain": "presse.economie.gouv.fr",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "presse.economie.gouv.fr",
+    "score": 155,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-15T04:09:03.839050+00:00"
   }
 ];
