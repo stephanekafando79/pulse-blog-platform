@@ -11,9 +11,9 @@
       "TechNews"
     ],
     "source": "simonwillison.net",
-    "score": 263,
-    "commentsCount": 37,
-    "publishedAt": "2026-12-15T04:09:02.975752+00:00"
+    "score": 304,
+    "commentsCount": 39,
+    "publishedAt": "2026-12-15T04:46:24.755155+00:00"
   },
   {
     "id": "hn-50895017",
@@ -27,9 +27,9 @@
       "TechNews"
     ],
     "source": "openai.com",
-    "score": 1176,
-    "commentsCount": 355,
-    "publishedAt": "2026-12-15T04:09:03.131656+00:00"
+    "score": 1207,
+    "commentsCount": 363,
+    "publishedAt": "2026-12-15T04:46:24.874279+00:00"
   },
   {
     "id": "hn-50889013",
@@ -43,9 +43,9 @@
       "TechNews"
     ],
     "source": "api-docs.deepseek.com",
-    "score": 1964,
-    "commentsCount": 126,
-    "publishedAt": "2026-12-15T04:09:03.275850+00:00"
+    "score": 1978,
+    "commentsCount": 129,
+    "publishedAt": "2026-12-15T04:46:24.987210+00:00"
   },
   {
     "id": "hn-50854178",
@@ -59,25 +59,9 @@
       "TechNews"
     ],
     "source": "sslboard.com",
-    "score": 21,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-15T04:09:03.394289+00:00"
-  },
-  {
-    "id": "hn-50899849",
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "domain": "haiku-os.org",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "haiku-os.org",
-    "score": 37,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-15T04:09:03.522122+00:00"
+    "score": 39,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-15T04:46:25.102554+00:00"
   },
   {
     "id": "hn-50895419",
@@ -91,9 +75,25 @@
       "TechNews"
     ],
     "source": "rfd.shared.oxide.computer",
-    "score": 249,
+    "score": 269,
     "commentsCount": 13,
-    "publishedAt": "2026-12-15T04:09:03.638274+00:00"
+    "publishedAt": "2026-12-15T04:46:25.222690+00:00"
+  },
+  {
+    "id": "hn-50899849",
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "domain": "haiku-os.org",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "haiku-os.org",
+    "score": 46,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-15T04:46:25.340423+00:00"
   },
   {
     "id": "hn-50896804",
@@ -107,24 +107,24 @@
       "TechNews"
     ],
     "source": "github.com",
-    "score": 227,
-    "commentsCount": 34,
-    "publishedAt": "2026-12-15T04:09:03.736404+00:00"
+    "score": 237,
+    "commentsCount": 35,
+    "publishedAt": "2026-12-15T04:46:25.457221+00:00"
   },
   {
-    "id": "hn-50897197",
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "domain": "presse.economie.gouv.fr",
-    "category": "Technology",
+    "id": "hn-50899866",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/",
+    "domain": "taggart-tech.com",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "presse.economie.gouv.fr",
-    "score": 155,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-15T04:09:03.839050+00:00"
+    "source": "taggart-tech.com",
+    "score": 44,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-15T04:46:25.571179+00:00"
   }
 ]
