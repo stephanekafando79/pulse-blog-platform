@@ -1,6 +1,6 @@
 /**
  * Pulse Auto-Generated Daily Articles
- * Last Updated: 2026-12-16T03:16:44.744129+00:00
+ * Last Updated: 2026-12-16T18:28:41.111136+00:00
  */
 window.PULSE_DAILY_ARTICLES = [
   {
@@ -28,10 +28,10 @@ window.PULSE_DAILY_ARTICLES = [
       "bio": "Venture Partner & Startup Analyst. Tracking seed-stage deep tech, developer tools & YC cohorts.",
       "badge": "Startup & VC Lead"
     },
-    "publishedAt": "2026-12-16T03:16:44.740154+00:00",
+    "publishedAt": "2026-12-16T18:28:41.108347+00:00",
     "readTime": "3 min read",
-    "likes": 36,
-    "views": 361,
+    "likes": 44,
+    "views": 385,
     "featured": true,
     "isDaily": true,
     "comments": [
@@ -46,8 +46,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "Tech Agency Director"
         },
         "text": "We advise enterprise founders daily. The ones succeeding have zero sales overhead—they build high-signal developer documentation and zero-friction self-serve APIs.",
-        "createdAt": "2026-12-16T03:16:44.740109+00:00",
-        "likes": 19
+        "createdAt": "2026-12-16T18:28:41.108316+00:00",
+        "likes": 16
       },
       {
         "id": "c-auto-2026-12-16-2",
@@ -60,8 +60,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "AI & ML Specialist"
         },
         "text": "Startups building thin wrappers around proprietary APIs are dying out. The winners have proprietary evaluation benchmarks and domain-specific dataset loops.",
-        "createdAt": "2026-12-16T03:16:44.740132+00:00",
-        "likes": 33
+        "createdAt": "2026-12-16T18:28:41.108331+00:00",
+        "likes": 18
       },
       {
         "id": "c-auto-2026-12-16-3",
@@ -74,8 +74,8 @@ window.PULSE_DAILY_ARTICLES = [
           "badge": "Threat Intel Lead"
         },
         "text": "Enterprise procurement has gotten remarkably strict. Even seed-stage startups must provide SOC2 Type II and third-party penetration reports before signing $50k+ contracts.",
-        "createdAt": "2026-12-16T03:16:44.740138+00:00",
-        "likes": 33
+        "createdAt": "2026-12-16T18:28:41.108334+00:00",
+        "likes": 34
       }
     ]
   },
