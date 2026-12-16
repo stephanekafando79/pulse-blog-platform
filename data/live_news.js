@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-16T18:28:41.106538+00:00
+ * Last Updated: 2026-12-16T18:46:19.489544+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.google",
-    "score": 377,
-    "commentsCount": 50,
-    "publishedAt": "2026-12-16T18:28:40.538044+00:00"
+    "score": 407,
+    "commentsCount": 52,
+    "publishedAt": "2026-12-16T18:46:18.947666+00:00"
   },
   {
     "id": "hn-50920167",
@@ -31,25 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "apple.com",
-    "score": 251,
-    "commentsCount": 19,
-    "publishedAt": "2026-12-16T18:28:40.620559+00:00"
-  },
-  {
-    "id": "hn-50920909",
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/saadkamal/opensky",
-    "domain": "github.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 214,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-16T18:28:40.696518+00:00"
+    "score": 266,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-16T18:46:19.023536+00:00"
   },
   {
     "id": "hn-50921788",
@@ -63,9 +47,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "allstate.com",
-    "score": 197,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-16T18:28:40.781474+00:00"
+    "score": 217,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-16T18:46:19.093581+00:00"
+  },
+  {
+    "id": "hn-50920909",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "domain": "github.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 234,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-16T18:46:19.161536+00:00"
   },
   {
     "id": "hn-50921804",
@@ -79,25 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "fast.ai",
-    "score": 74,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-16T18:28:40.854950+00:00"
-  },
-  {
-    "id": "hn-50921426",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "domain": "reuters.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "reuters.com",
-    "score": 304,
+    "score": 99,
     "commentsCount": 19,
-    "publishedAt": "2026-12-16T18:28:40.938580+00:00"
+    "publishedAt": "2026-12-16T18:46:19.237126+00:00"
   },
   {
     "id": "hn-50919789",
@@ -111,24 +95,40 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "arxiv.org",
-    "score": 153,
-    "commentsCount": 16,
-    "publishedAt": "2026-12-16T18:28:41.017848+00:00"
+    "score": 163,
+    "commentsCount": 17,
+    "publishedAt": "2026-12-16T18:46:19.344326+00:00"
   },
   {
-    "id": "hn-50918356",
-    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "url": "https://blog.ui.com/article/introducing-unifi-remote",
-    "domain": "blog.ui.com",
-    "category": "Hardware",
+    "id": "hn-50921426",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "domain": "reuters.com",
+    "category": "AI & ML",
     "tags": [
-      "Hardware",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "blog.ui.com",
-    "score": 212,
-    "commentsCount": 21,
-    "publishedAt": "2026-12-16T18:28:41.106169+00:00"
+    "source": "reuters.com",
+    "score": 329,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-16T18:46:19.422157+00:00"
+  },
+  {
+    "id": "hn-50923141",
+    "title": "Toronto approves one-year data centre moratorium",
+    "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+    "domain": "dcnnmagazine.com",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "dcnnmagazine.com",
+    "score": 18,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-16T18:46:19.489150+00:00"
   }
 ];
