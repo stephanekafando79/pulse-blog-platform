@@ -11,9 +11,9 @@
       "TechNews"
     ],
     "source": "youtube.com",
-    "score": 240,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-16T03:16:44.113056+00:00"
+    "score": 271,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-16T03:36:00.511061+00:00"
   },
   {
     "id": "hn-50906571",
@@ -27,25 +27,9 @@
       "TechNews"
     ],
     "source": "github.com",
-    "score": 1852,
-    "commentsCount": 107,
-    "publishedAt": "2026-12-16T03:16:44.193918+00:00"
-  },
-  {
-    "id": "hn-50910525",
-    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "url": "https://www.health100.com/phr_privacy_policy",
-    "domain": "health100.com",
-    "category": "Cybersecurity",
-    "tags": [
-      "Cybersecurity",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "health100.com",
-    "score": 340,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-16T03:16:44.271314+00:00"
+    "score": 1866,
+    "commentsCount": 109,
+    "publishedAt": "2026-12-16T03:36:00.591960+00:00"
   },
   {
     "id": "hn-50909348",
@@ -59,9 +43,25 @@
       "TechNews"
     ],
     "source": "blog.comma.ai",
-    "score": 636,
-    "commentsCount": 58,
-    "publishedAt": "2026-12-16T03:16:44.408641+00:00"
+    "score": 643,
+    "commentsCount": 59,
+    "publishedAt": "2026-12-16T03:36:00.672553+00:00"
+  },
+  {
+    "id": "hn-50910525",
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "domain": "health100.com",
+    "category": "Cybersecurity",
+    "tags": [
+      "Cybersecurity",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "health100.com",
+    "score": 343,
+    "commentsCount": 23,
+    "publishedAt": "2026-12-16T03:36:00.752582+00:00"
   },
   {
     "id": "hn-50911482",
@@ -75,9 +75,9 @@
       "TechNews"
     ],
     "source": "blog.google",
-    "score": 238,
+    "score": 249,
     "commentsCount": 23,
-    "publishedAt": "2026-12-16T03:16:44.487767+00:00"
+    "publishedAt": "2026-12-16T03:36:00.832629+00:00"
   },
   {
     "id": "hn-50913048",
@@ -91,9 +91,9 @@
       "TechNews"
     ],
     "source": "openintelligence.foundation",
-    "score": 374,
+    "score": 411,
     "commentsCount": 43,
-    "publishedAt": "2026-12-16T03:16:44.566763+00:00"
+    "publishedAt": "2026-12-16T03:36:00.912252+00:00"
   },
   {
     "id": "hn-50913660",
@@ -107,24 +107,24 @@
       "TechNews"
     ],
     "source": "blog.voyageai.com",
-    "score": 27,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-16T03:16:44.653681+00:00"
+    "score": 31,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-16T03:36:00.986718+00:00"
   },
   {
-    "id": "hn-50912733",
-    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-    "domain": "aeaweb.org",
-    "category": "OS",
+    "id": "hn-50914441",
+    "title": "AI Attack Tools Are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "domain": "krebsonsecurity.com",
+    "category": "APPs",
     "tags": [
-      "OS",
+      "APPs",
       "Breaking",
       "TechNews"
     ],
-    "source": "aeaweb.org",
-    "score": 53,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-16T03:16:44.736750+00:00"
+    "source": "krebsonsecurity.com",
+    "score": 5,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-16T03:36:01.062943+00:00"
   }
 ]
