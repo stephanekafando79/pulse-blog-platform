@@ -1,102 +1,118 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-17T14:58:06.455448+00:00
+ * Last Updated: 2026-12-18T14:28:39.882388+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50936183",
-    "title": "Bill C-22's passage is a generational mistake",
-    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "domain": "openmedia.org",
+    "id": "hn-50950460",
+    "title": "Show HN: Everything Is Shit Now",
+    "url": "https://enshittification.peng.ly/",
+    "domain": "enshittification.peng.ly",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "openmedia.org",
-    "score": 106,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-17T14:58:05.501654+00:00"
+    "source": "enshittification.peng.ly",
+    "score": 491,
+    "commentsCount": 70,
+    "publishedAt": "2026-12-18T14:28:39.001368+00:00"
   },
   {
-    "id": "hn-50936130",
-    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "domain": "github.com",
-    "category": "Cybersecurity",
+    "id": "hn-50951237",
+    "title": "Long Live Anna's Archive",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "domain": "murugappan.com",
+    "category": "Technology",
     "tags": [
-      "Cybersecurity",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 36,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-17T14:58:05.797266+00:00"
+    "source": "murugappan.com",
+    "score": 84,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-18T14:28:39.120349+00:00"
   },
   {
-    "id": "hn-50935665",
-    "title": "Thailand to charge $13 entry fee",
-    "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
-    "domain": "thestandard.com.hk",
+    "id": "hn-50950000",
+    "title": "IP address retention by ISPs approved in Germany",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "domain": "bundestag.de",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "bundestag.de",
+    "score": 271,
+    "commentsCount": 33,
+    "publishedAt": "2026-12-18T14:28:39.249058+00:00"
+  },
+  {
+    "id": "hn-50948647",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "domain": "hamel.dev",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "thestandard.com.hk",
-    "score": 76,
-    "commentsCount": 17,
-    "publishedAt": "2026-12-17T14:58:05.910660+00:00"
+    "source": "hamel.dev",
+    "score": 229,
+    "commentsCount": 39,
+    "publishedAt": "2026-12-18T14:28:39.374967+00:00"
   },
   {
-    "id": "hn-50924202",
-    "title": "The end of Anna's Archive",
-    "url": "https://annas-archive.gl/",
-    "domain": "annas-archive.gl",
+    "id": "hn-50947153",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "domain": "meet.hn",
+    "category": "Cybersecurity",
+    "tags": [
+      "Cybersecurity",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "meet.hn",
+    "score": 585,
+    "commentsCount": 86,
+    "publishedAt": "2026-12-18T14:28:39.521092+00:00"
+  },
+  {
+    "id": "hn-50947421",
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "domain": "github.com",
+    "category": "Hardware",
+    "tags": [
+      "Hardware",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 410,
+    "commentsCount": 31,
+    "publishedAt": "2026-12-18T14:28:39.643699+00:00"
+  },
+  {
+    "id": "hn-50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "domain": "mistral.ai",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "annas-archive.gl",
-    "score": 3587,
-    "commentsCount": 223,
-    "publishedAt": "2026-12-17T14:58:06.046640+00:00"
-  },
-  {
-    "id": "hn-50925154",
-    "title": "Own Your Phone",
-    "url": "https://www.ownyourphone.org/",
-    "domain": "ownyourphone.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "ownyourphone.org",
-    "score": 1510,
-    "commentsCount": 75,
-    "publishedAt": "2026-12-17T14:58:06.321977+00:00"
-  },
-  {
-    "id": "hn-50877720",
-    "title": "2027 is prime year",
-    "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-    "domain": "community.wolfram.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "community.wolfram.com",
-    "score": 225,
-    "commentsCount": 26,
-    "publishedAt": "2026-12-17T14:58:06.454968+00:00"
+    "source": "mistral.ai",
+    "score": 1509,
+    "commentsCount": 77,
+    "publishedAt": "2026-12-18T14:28:39.882010+00:00"
   }
 ];
