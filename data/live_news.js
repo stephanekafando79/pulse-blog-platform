@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-18T14:28:39.882388+00:00
+ * Last Updated: 2026-12-18T14:49:22.775174+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "enshittification.peng.ly",
-    "score": 491,
-    "commentsCount": 70,
-    "publishedAt": "2026-12-18T14:28:39.001368+00:00"
+    "score": 572,
+    "commentsCount": 81,
+    "publishedAt": "2026-12-18T14:49:21.953678+00:00"
   },
   {
     "id": "hn-50951237",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "murugappan.com",
-    "score": 84,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-18T14:28:39.120349+00:00"
+    "score": 145,
+    "commentsCount": 9,
+    "publishedAt": "2026-12-18T14:49:22.044408+00:00"
   },
   {
     "id": "hn-50950000",
@@ -47,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "bundestag.de",
-    "score": 271,
-    "commentsCount": 33,
-    "publishedAt": "2026-12-18T14:28:39.249058+00:00"
+    "score": 282,
+    "commentsCount": 35,
+    "publishedAt": "2026-12-18T14:49:22.132342+00:00"
   },
   {
     "id": "hn-50948647",
@@ -63,9 +63,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "hamel.dev",
-    "score": 229,
-    "commentsCount": 39,
-    "publishedAt": "2026-12-18T14:28:39.374967+00:00"
+    "score": 242,
+    "commentsCount": 43,
+    "publishedAt": "2026-12-18T14:49:22.271736+00:00"
+  },
+  {
+    "id": "hn-50951473",
+    "title": "Using Apple's foundation models in Wolfram Language sessions",
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "domain": "community.wolfram.com",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "community.wolfram.com",
+    "score": 17,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-18T14:49:22.366663+00:00"
   },
   {
     "id": "hn-50947153",
@@ -79,9 +95,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "meet.hn",
-    "score": 585,
-    "commentsCount": 86,
-    "publishedAt": "2026-12-18T14:28:39.521092+00:00"
+    "score": 602,
+    "commentsCount": 88,
+    "publishedAt": "2026-12-18T14:49:22.489420+00:00"
   },
   {
     "id": "hn-50947421",
@@ -95,24 +111,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 410,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-18T14:28:39.643699+00:00"
-  },
-  {
-    "id": "hn-50940325",
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "domain": "mistral.ai",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "mistral.ai",
-    "score": 1509,
-    "commentsCount": 77,
-    "publishedAt": "2026-12-18T14:28:39.882010+00:00"
+    "score": 419,
+    "commentsCount": 32,
+    "publishedAt": "2026-12-18T14:49:22.646389+00:00"
   }
 ];
