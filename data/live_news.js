@@ -1,118 +1,118 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-18T14:49:22.775174+00:00
+ * Last Updated: 2026-12-19T13:39:46.783957+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50950460",
-    "title": "Show HN: Everything Is Shit Now",
-    "url": "https://enshittification.peng.ly/",
-    "domain": "enshittification.peng.ly",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "enshittification.peng.ly",
-    "score": 572,
-    "commentsCount": 81,
-    "publishedAt": "2026-12-18T14:49:21.953678+00:00"
-  },
-  {
-    "id": "hn-50951237",
-    "title": "Long Live Anna's Archive",
-    "url": "https://murugappan.com/long-live-annas-archive/",
-    "domain": "murugappan.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "murugappan.com",
-    "score": 145,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-18T14:49:22.044408+00:00"
-  },
-  {
-    "id": "hn-50950000",
-    "title": "IP address retention by ISPs approved in Germany",
-    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-    "domain": "bundestag.de",
+    "id": "hn-50920154",
+    "title": "What Happened to 3dfx",
+    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "domain": "dfarq.homeip.net",
     "category": "APPs",
     "tags": [
       "APPs",
       "Breaking",
       "TechNews"
     ],
-    "source": "bundestag.de",
-    "score": 282,
-    "commentsCount": 35,
-    "publishedAt": "2026-12-18T14:49:22.132342+00:00"
+    "source": "dfarq.homeip.net",
+    "score": 76,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-19T13:39:46.366653+00:00"
   },
   {
-    "id": "hn-50948647",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "domain": "hamel.dev",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "hamel.dev",
-    "score": 242,
-    "commentsCount": 43,
-    "publishedAt": "2026-12-18T14:49:22.271736+00:00"
-  },
-  {
-    "id": "hn-50951473",
-    "title": "Using Apple's foundation models in Wolfram Language sessions",
-    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-    "domain": "community.wolfram.com",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "community.wolfram.com",
-    "score": 17,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-18T14:49:22.366663+00:00"
-  },
-  {
-    "id": "hn-50947153",
-    "title": "The Hacker News community in your city",
-    "url": "https://meet.hn",
-    "domain": "meet.hn",
-    "category": "Cybersecurity",
-    "tags": [
-      "Cybersecurity",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "meet.hn",
-    "score": 602,
-    "commentsCount": 88,
-    "publishedAt": "2026-12-18T14:49:22.489420+00:00"
-  },
-  {
-    "id": "hn-50947421",
-    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "domain": "github.com",
+    "id": "hn-50955002",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "domain": "project-elyx.github.io",
     "category": "Hardware",
     "tags": [
       "Hardware",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 419,
-    "commentsCount": 32,
-    "publishedAt": "2026-12-18T14:49:22.646389+00:00"
+    "source": "project-elyx.github.io",
+    "score": 1272,
+    "commentsCount": 55,
+    "publishedAt": "2026-12-19T13:39:46.433091+00:00"
+  },
+  {
+    "id": "hn-50957517",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "domain": "dev.meta.ai",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "dev.meta.ai",
+    "score": 614,
+    "commentsCount": 47,
+    "publishedAt": "2026-12-19T13:39:46.506303+00:00"
+  },
+  {
+    "id": "hn-50960211",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "domain": "weirdware.io",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "weirdware.io",
+    "score": 313,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-19T13:39:46.574393+00:00"
+  },
+  {
+    "id": "hn-50919853",
+    "title": "The Missing IBM Slides",
+    "url": "https://mylesmarino.com/posts/ibm",
+    "domain": "mylesmarino.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "mylesmarino.com",
+    "score": 104,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-19T13:39:46.649230+00:00"
+  },
+  {
+    "id": "hn-50915267",
+    "title": "PureDarwin 2026.12: A Fresh Start",
+    "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "domain": "puredarwin.org",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "puredarwin.org",
+    "score": 56,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-19T13:39:46.718572+00:00"
+  },
+  {
+    "id": "hn-50957790",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "domain": "portwatch-vi.xyz",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "portwatch-vi.xyz",
+    "score": 533,
+    "commentsCount": 60,
+    "publishedAt": "2026-12-19T13:39:46.783624+00:00"
   }
 ];
