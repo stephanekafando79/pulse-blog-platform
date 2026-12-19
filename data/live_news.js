@@ -1,23 +1,23 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-19T13:39:46.783957+00:00
+ * Last Updated: 2026-12-19T13:57:36.580676+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50920154",
-    "title": "What Happened to 3dfx",
-    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
-    "domain": "dfarq.homeip.net",
-    "category": "APPs",
+    "id": "hn-50964784",
+    "title": "The Wastefulness of Tech",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "domain": "tadaima.bearblog.dev",
+    "category": "Technology",
     "tags": [
-      "APPs",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "dfarq.homeip.net",
-    "score": 76,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-19T13:39:46.366653+00:00"
+    "source": "tadaima.bearblog.dev",
+    "score": 17,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-19T13:57:35.728918+00:00"
   },
   {
     "id": "hn-50955002",
@@ -31,9 +31,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "project-elyx.github.io",
-    "score": 1272,
+    "score": 1281,
     "commentsCount": 55,
-    "publishedAt": "2026-12-19T13:39:46.433091+00:00"
+    "publishedAt": "2026-12-19T13:57:35.869542+00:00"
+  },
+  {
+    "id": "hn-50920154",
+    "title": "What Happened to 3dfx",
+    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "domain": "dfarq.homeip.net",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "dfarq.homeip.net",
+    "score": 83,
+    "commentsCount": 14,
+    "publishedAt": "2026-12-19T13:57:36.015398+00:00"
   },
   {
     "id": "hn-50957517",
@@ -47,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "dev.meta.ai",
-    "score": 614,
+    "score": 624,
     "commentsCount": 47,
-    "publishedAt": "2026-12-19T13:39:46.506303+00:00"
+    "publishedAt": "2026-12-19T13:57:36.147623+00:00"
   },
   {
     "id": "hn-50960211",
@@ -63,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "weirdware.io",
-    "score": 313,
+    "score": 314,
     "commentsCount": 20,
-    "publishedAt": "2026-12-19T13:39:46.574393+00:00"
+    "publishedAt": "2026-12-19T13:57:36.304035+00:00"
   },
   {
     "id": "hn-50919853",
@@ -79,9 +95,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "mylesmarino.com",
-    "score": 104,
+    "score": 107,
     "commentsCount": 6,
-    "publishedAt": "2026-12-19T13:39:46.649230+00:00"
+    "publishedAt": "2026-12-19T13:57:36.443035+00:00"
   },
   {
     "id": "hn-50915267",
@@ -95,24 +111,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "puredarwin.org",
-    "score": 56,
+    "score": 61,
     "commentsCount": 5,
-    "publishedAt": "2026-12-19T13:39:46.718572+00:00"
-  },
-  {
-    "id": "hn-50957790",
-    "title": "GTA VI Now Playable at 30 FPS on Linux",
-    "url": "https://portwatch-vi.xyz/",
-    "domain": "portwatch-vi.xyz",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "portwatch-vi.xyz",
-    "score": 533,
-    "commentsCount": 60,
-    "publishedAt": "2026-12-19T13:39:46.783624+00:00"
+    "publishedAt": "2026-12-19T13:57:36.580338+00:00"
   }
 ];
