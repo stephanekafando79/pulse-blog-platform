@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-20T13:52:06.163231+00:00
+ * Last Updated: 2026-12-20T14:12:45.180842+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 253,
-    "commentsCount": 25,
-    "publishedAt": "2026-12-20T13:52:05.336572+00:00"
+    "score": 325,
+    "commentsCount": 28,
+    "publishedAt": "2026-12-20T14:12:44.049078+00:00"
   },
   {
     "id": "hn-50974454",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "colinhacks.com",
-    "score": 276,
-    "commentsCount": 21,
-    "publishedAt": "2026-12-20T13:52:05.570294+00:00"
+    "score": 285,
+    "commentsCount": 22,
+    "publishedAt": "2026-12-20T14:12:44.413644+00:00"
   },
   {
     "id": "hn-50945257",
@@ -47,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "dcaulfield.com",
-    "score": 98,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-20T13:52:05.700278+00:00"
+    "score": 104,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-20T14:12:44.544992+00:00"
   },
   {
     "id": "hn-50975293",
@@ -63,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "fahrplan.events.ccc.de",
-    "score": 35,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-20T13:52:05.824155+00:00"
+    "score": 49,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-20T14:12:44.729959+00:00"
   },
   {
     "id": "hn-50950128",
@@ -79,24 +79,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "en.wikipedia.org",
-    "score": 20,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-20T13:52:06.053214+00:00"
+    "score": 28,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-20T14:12:44.843114+00:00"
   },
   {
-    "id": "hn-50939404",
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "url": "https://mightycamera.com/pro",
-    "domain": "mightycamera.com",
+    "id": "hn-50937697",
+    "title": "Rome: Rise and Fall – A new C64 strategy game",
+    "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "domain": "windigoproductions.itch.io",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "mightycamera.com",
-    "score": 47,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-20T13:52:06.162864+00:00"
+    "source": "windigoproductions.itch.io",
+    "score": 25,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-20T14:12:45.136768+00:00"
   }
 ];
