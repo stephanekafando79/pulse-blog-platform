@@ -1,118 +1,118 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-19T13:57:36.580676+00:00
+ * Last Updated: 2026-12-20T04:28:49.578726+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50964784",
-    "title": "The Wastefulness of Tech",
-    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-    "domain": "tadaima.bearblog.dev",
+    "id": "hn-50972876",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "domain": "compute.cheap",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "tadaima.bearblog.dev",
-    "score": 17,
-    "commentsCount": 2,
-    "publishedAt": "2026-12-19T13:57:35.728918+00:00"
+    "source": "compute.cheap",
+    "score": 62,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-20T04:28:47.724079+00:00"
   },
   {
-    "id": "hn-50955002",
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "url": "https://project-elyx.github.io/ATor/",
-    "domain": "project-elyx.github.io",
-    "category": "Hardware",
+    "id": "hn-50972208",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "domain": "alphaxiv.org",
+    "category": "Technology",
     "tags": [
-      "Hardware",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "project-elyx.github.io",
-    "score": 1281,
+    "source": "alphaxiv.org",
+    "score": 129,
+    "commentsCount": 29,
+    "publishedAt": "2026-12-20T04:28:48.969581+00:00"
+  },
+  {
+    "id": "hn-50971112",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "domain": "lukasschwab.me",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "lukasschwab.me",
+    "score": 563,
     "commentsCount": 55,
-    "publishedAt": "2026-12-19T13:57:35.869542+00:00"
+    "publishedAt": "2026-12-20T04:28:49.086323+00:00"
   },
   {
-    "id": "hn-50920154",
-    "title": "What Happened to 3dfx",
-    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
-    "domain": "dfarq.homeip.net",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "dfarq.homeip.net",
-    "score": 83,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-19T13:57:36.015398+00:00"
-  },
-  {
-    "id": "hn-50957517",
-    "title": "Muse Glimmer 1.5",
-    "url": "https://dev.meta.ai/models/muse-glimmer",
-    "domain": "dev.meta.ai",
+    "id": "hn-50965110",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "domain": "quin.fyi",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "dev.meta.ai",
-    "score": 624,
-    "commentsCount": 47,
-    "publishedAt": "2026-12-19T13:57:36.147623+00:00"
+    "source": "quin.fyi",
+    "score": 268,
+    "commentsCount": 27,
+    "publishedAt": "2026-12-20T04:28:49.210408+00:00"
   },
   {
-    "id": "hn-50960211",
-    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-    "domain": "weirdware.io",
-    "category": "OS",
+    "id": "hn-50955613",
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "domain": "weirdgloop.org",
+    "category": "AI & ML",
     "tags": [
-      "OS",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "weirdware.io",
-    "score": 314,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-19T13:57:36.304035+00:00"
+    "source": "weirdgloop.org",
+    "score": 223,
+    "commentsCount": 28,
+    "publishedAt": "2026-12-20T04:28:49.326186+00:00"
   },
   {
-    "id": "hn-50919853",
-    "title": "The Missing IBM Slides",
-    "url": "https://mylesmarino.com/posts/ibm",
-    "domain": "mylesmarino.com",
+    "id": "hn-50935372",
+    "title": "The idea was so cool I just had to try it",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "domain": "unsung.aresluna.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "mylesmarino.com",
-    "score": 107,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-19T13:57:36.443035+00:00"
+    "source": "unsung.aresluna.org",
+    "score": 37,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-20T04:28:49.451481+00:00"
   },
   {
-    "id": "hn-50915267",
-    "title": "PureDarwin 2026.12: A Fresh Start",
-    "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-    "domain": "puredarwin.org",
+    "id": "hn-50972693",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "domain": "daniellitt.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "puredarwin.org",
-    "score": 61,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-19T13:57:36.580338+00:00"
+    "source": "daniellitt.com",
+    "score": 171,
+    "commentsCount": 31,
+    "publishedAt": "2026-12-20T04:28:49.578353+00:00"
   }
 ];
