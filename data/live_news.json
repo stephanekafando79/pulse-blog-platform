@@ -1,114 +1,98 @@
 [
   {
-    "id": "hn-50972876",
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "domain": "compute.cheap",
+    "id": "hn-50976255",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "domain": "github.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "compute.cheap",
-    "score": 62,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-20T04:28:47.724079+00:00"
+    "source": "github.com",
+    "score": 253,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-20T13:52:05.336572+00:00"
   },
   {
-    "id": "hn-50972208",
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "domain": "alphaxiv.org",
+    "id": "hn-50974454",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "domain": "colinhacks.com",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "colinhacks.com",
+    "score": 276,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-20T13:52:05.570294+00:00"
+  },
+  {
+    "id": "hn-50945257",
+    "title": "We Still Need to Memorise",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "domain": "dcaulfield.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "alphaxiv.org",
-    "score": 129,
-    "commentsCount": 29,
-    "publishedAt": "2026-12-20T04:28:48.969581+00:00"
+    "source": "dcaulfield.com",
+    "score": 98,
+    "commentsCount": 14,
+    "publishedAt": "2026-12-20T13:52:05.700278+00:00"
   },
   {
-    "id": "hn-50971112",
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "domain": "lukasschwab.me",
+    "id": "hn-50975293",
+    "title": "40C3 – Schedule Calendar",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "domain": "fahrplan.events.ccc.de",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "lukasschwab.me",
-    "score": 563,
-    "commentsCount": 55,
-    "publishedAt": "2026-12-20T04:28:49.086323+00:00"
-  },
-  {
-    "id": "hn-50965110",
-    "title": "What code looks like when you're blind",
-    "url": "https://quin.fyi/posts/what-code-looks-like.html",
-    "domain": "quin.fyi",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "quin.fyi",
-    "score": 268,
-    "commentsCount": 27,
-    "publishedAt": "2026-12-20T04:28:49.210408+00:00"
-  },
-  {
-    "id": "hn-50955613",
-    "title": "City Wikis could make the internet kinda fun again",
-    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "domain": "weirdgloop.org",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "weirdgloop.org",
-    "score": 223,
-    "commentsCount": 28,
-    "publishedAt": "2026-12-20T04:28:49.326186+00:00"
-  },
-  {
-    "id": "hn-50935372",
-    "title": "The idea was so cool I just had to try it",
-    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-    "domain": "unsung.aresluna.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "unsung.aresluna.org",
-    "score": 37,
+    "source": "fahrplan.events.ccc.de",
+    "score": 35,
     "commentsCount": 2,
-    "publishedAt": "2026-12-20T04:28:49.451481+00:00"
+    "publishedAt": "2026-12-20T13:52:05.824155+00:00"
   },
   {
-    "id": "hn-50972693",
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "domain": "daniellitt.com",
+    "id": "hn-50950128",
+    "title": "Great Stalacpipe Organ",
+    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "domain": "en.wikipedia.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "daniellitt.com",
-    "score": 171,
-    "commentsCount": 31,
-    "publishedAt": "2026-12-20T04:28:49.578353+00:00"
+    "source": "en.wikipedia.org",
+    "score": 20,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-20T13:52:06.053214+00:00"
+  },
+  {
+    "id": "hn-50939404",
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "url": "https://mightycamera.com/pro",
+    "domain": "mightycamera.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "mightycamera.com",
+    "score": 47,
+    "commentsCount": 7,
+    "publishedAt": "2026-12-20T13:52:06.162864+00:00"
   }
 ]
