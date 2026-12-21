@@ -1,102 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-20T14:12:45.180842+00:00
+ * Last Updated: 2026-12-21T17:19:54.113886+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-50976255",
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "domain": "github.com",
+    "id": "hn-50991352",
+    "title": "Anthropic Wants to End Humanity's Good Fortunes",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "domain": "simmsreeve.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 325,
-    "commentsCount": 28,
-    "publishedAt": "2026-12-20T14:12:44.049078+00:00"
+    "source": "simmsreeve.com",
+    "score": 646,
+    "commentsCount": 53,
+    "publishedAt": "2026-12-21T17:19:53.291648+00:00"
   },
   {
-    "id": "hn-50974454",
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "domain": "colinhacks.com",
-    "category": "APPs",
+    "id": "hn-50992330",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "domain": "research.jfrog.com",
+    "category": "OS",
     "tags": [
-      "APPs",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "colinhacks.com",
-    "score": 285,
-    "commentsCount": 22,
-    "publishedAt": "2026-12-20T14:12:44.413644+00:00"
+    "source": "research.jfrog.com",
+    "score": 86,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-21T17:19:53.406550+00:00"
   },
   {
-    "id": "hn-50945257",
-    "title": "We Still Need to Memorise",
-    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-    "domain": "dcaulfield.com",
+    "id": "hn-50990663",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "domain": "openai.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "openai.com",
+    "score": 204,
+    "commentsCount": 17,
+    "publishedAt": "2026-12-21T17:19:53.527145+00:00"
+  },
+  {
+    "id": "hn-50991037",
+    "title": "Darktable 5.8.0 Released",
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "domain": "darktable.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "dcaulfield.com",
-    "score": 104,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-20T14:12:44.544992+00:00"
+    "source": "darktable.org",
+    "score": 128,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-21T17:19:53.634536+00:00"
   },
   {
-    "id": "hn-50975293",
-    "title": "40C3 – Schedule Calendar",
-    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-    "domain": "fahrplan.events.ccc.de",
+    "id": "hn-50991112",
+    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "domain": "quantamagazine.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "fahrplan.events.ccc.de",
-    "score": 49,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-20T14:12:44.729959+00:00"
+    "source": "quantamagazine.org",
+    "score": 123,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-21T17:19:53.744452+00:00"
   },
   {
-    "id": "hn-50950128",
-    "title": "Great Stalacpipe Organ",
-    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-    "domain": "en.wikipedia.org",
+    "id": "hn-50991498",
+    "title": "The Anti-Singularity",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+    "domain": "math.columbia.edu",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "en.wikipedia.org",
-    "score": 28,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-20T14:12:44.843114+00:00"
+    "source": "math.columbia.edu",
+    "score": 100,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-21T17:19:53.872663+00:00"
   },
   {
-    "id": "hn-50937697",
-    "title": "Rome: Rise and Fall – A new C64 strategy game",
-    "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-    "domain": "windigoproductions.itch.io",
+    "id": "hn-50989948",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "domain": "cam.ac.uk",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "cam.ac.uk",
+    "score": 204,
+    "commentsCount": 25,
+    "publishedAt": "2026-12-21T17:19:53.996023+00:00"
+  },
+  {
+    "id": "hn-50993391",
+    "title": "Pi Roam",
+    "url": "https://pi.dev/roam",
+    "domain": "pi.dev",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "windigoproductions.itch.io",
-    "score": 25,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-20T14:12:45.136768+00:00"
+    "source": "pi.dev",
+    "score": 6,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-21T17:19:54.113470+00:00"
   }
 ];
