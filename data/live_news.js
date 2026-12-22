@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-22T15:21:55.302592+00:00
+ * Last Updated: 2026-12-22T15:41:45.540777+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "aurorasilicon.org",
-    "score": 200,
-    "commentsCount": 28,
-    "publishedAt": "2026-12-22T15:21:54.489032+00:00"
+    "score": 266,
+    "commentsCount": 34,
+    "publishedAt": "2026-12-22T15:41:44.732890+00:00"
   },
   {
     "id": "hn-51006911",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "intechopen.com",
-    "score": 124,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-22T15:21:54.601421+00:00"
+    "score": 163,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-22T15:41:44.996527+00:00"
   },
   {
     "id": "hn-51002442",
@@ -47,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "comentr.com",
-    "score": 1227,
-    "commentsCount": 127,
-    "publishedAt": "2026-12-22T15:21:54.709719+00:00"
+    "score": 1271,
+    "commentsCount": 128,
+    "publishedAt": "2026-12-22T15:41:45.090562+00:00"
   },
   {
     "id": "hn-51005157",
@@ -63,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "developer.bosch-homecomfortgroup.com",
-    "score": 200,
-    "commentsCount": 26,
-    "publishedAt": "2026-12-22T15:21:54.822280+00:00"
+    "score": 219,
+    "commentsCount": 30,
+    "publishedAt": "2026-12-22T15:41:45.168336+00:00"
   },
   {
     "id": "hn-50999227",
@@ -79,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "claude.ai",
-    "score": 2522,
-    "commentsCount": 210,
-    "publishedAt": "2026-12-22T15:21:55.062612+00:00"
+    "score": 2549,
+    "commentsCount": 214,
+    "publishedAt": "2026-12-22T15:41:45.264370+00:00"
   },
   {
     "id": "hn-51000839",
@@ -95,8 +95,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "mutable.cc",
-    "score": 969,
-    "commentsCount": 48,
-    "publishedAt": "2026-12-22T15:21:55.179663+00:00"
+    "score": 997,
+    "commentsCount": 52,
+    "publishedAt": "2026-12-22T15:41:45.467965+00:00"
+  },
+  {
+    "id": "hn-50975459",
+    "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "domain": "railsatscale.com",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "railsatscale.com",
+    "score": 29,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-22T15:41:45.540366+00:00"
   }
 ];
