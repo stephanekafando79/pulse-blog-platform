@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-23T15:17:42.204450+00:00
+ * Last Updated: 2026-12-23T15:38:55.602685+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 206,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-23T15:17:41.600918+00:00"
+    "score": 248,
+    "commentsCount": 27,
+    "publishedAt": "2026-12-23T15:38:54.761545+00:00"
   },
   {
     "id": "hn-51022963",
@@ -31,25 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 65,
+    "score": 89,
     "commentsCount": 9,
-    "publishedAt": "2026-12-23T15:17:41.682910+00:00"
-  },
-  {
-    "id": "hn-51023688",
-    "title": "Mark Cuban's $150-a-month primary care proposal",
-    "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
-    "domain": "beckerspayer.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "beckerspayer.com",
-    "score": 28,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-23T15:17:41.845333+00:00"
+    "publishedAt": "2026-12-23T15:38:54.883237+00:00"
   },
   {
     "id": "hn-51023871",
@@ -63,41 +47,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "construction-physics.com",
-    "score": 19,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-23T15:17:41.928710+00:00"
+    "score": 27,
+    "commentsCount": 18,
+    "publishedAt": "2026-12-23T15:38:55.116418+00:00"
   },
   {
-    "id": "hn-51022222",
-    "title": "Companies Race to Make Their Cochlear Implants Invisible",
-    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-    "domain": "spectrum.ieee.org",
+    "id": "hn-51023701",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "domain": "huggingface.co",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "spectrum.ieee.org",
-    "score": 36,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-23T15:17:42.010471+00:00"
-  },
-  {
-    "id": "hn-51019176",
-    "title": "Moonshot Kimi 3.2 Flash",
-    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "domain": "platform.kimi.ai",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "platform.kimi.ai",
-    "score": 305,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-23T15:17:42.105326+00:00"
+    "source": "huggingface.co",
+    "score": 92,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-23T15:38:55.235359+00:00"
   },
   {
     "id": "hn-51022194",
@@ -111,8 +79,40 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "bl.uk",
-    "score": 40,
+    "score": 48,
     "commentsCount": 3,
-    "publishedAt": "2026-12-23T15:17:42.204044+00:00"
+    "publishedAt": "2026-12-23T15:38:55.360487+00:00"
+  },
+  {
+    "id": "hn-51019176",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "domain": "platform.kimi.ai",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "platform.kimi.ai",
+    "score": 317,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-23T15:38:55.472421+00:00"
+  },
+  {
+    "id": "hn-51022222",
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "domain": "spectrum.ieee.org",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "spectrum.ieee.org",
+    "score": 41,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-23T15:38:55.602271+00:00"
   }
 ];
