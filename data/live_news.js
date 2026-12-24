@@ -1,118 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-23T15:38:55.602685+00:00
+ * Last Updated: 2026-12-24T15:10:45.160840+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51022690",
-    "title": "Undocumented Hacker News Features",
-    "url": "https://github.com/minimaxir/hacker-news-undocumented",
-    "domain": "github.com",
-    "category": "Cybersecurity",
+    "id": "hn-51036197",
+    "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "domain": "thefirewall.eu",
+    "category": "Technology",
     "tags": [
-      "Cybersecurity",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 248,
-    "commentsCount": 27,
-    "publishedAt": "2026-12-23T15:38:54.761545+00:00"
+    "source": "thefirewall.eu",
+    "score": 776,
+    "commentsCount": 71,
+    "publishedAt": "2026-12-24T15:10:44.580875+00:00"
   },
   {
-    "id": "hn-51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "domain": "github.com",
+    "id": "hn-51036170",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "domain": "vectorwire.ai",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 89,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-23T15:38:54.883237+00:00"
+    "source": "vectorwire.ai",
+    "score": 473,
+    "commentsCount": 95,
+    "publishedAt": "2026-12-24T15:10:44.674900+00:00"
   },
   {
-    "id": "hn-51023871",
-    "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-    "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-    "domain": "construction-physics.com",
+    "id": "hn-51036267",
+    "title": "Meta Glasses Banned in the Netherlands",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "domain": "uitspraken.rechtspraak.nl",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "construction-physics.com",
-    "score": 27,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-23T15:38:55.116418+00:00"
+    "source": "uitspraken.rechtspraak.nl",
+    "score": 411,
+    "commentsCount": 22,
+    "publishedAt": "2026-12-24T15:10:44.753747+00:00"
   },
   {
-    "id": "hn-51023701",
-    "title": "GLM-5.4 Weights Released",
-    "url": "https://huggingface.co/zai-org/GLM-5.4",
-    "domain": "huggingface.co",
+    "id": "hn-51037432",
+    "title": "Loyal Puli 1.5",
+    "url": "https://loyal.ai/puli1.5",
+    "domain": "loyal.ai",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "huggingface.co",
-    "score": 92,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-23T15:38:55.235359+00:00"
+    "source": "loyal.ai",
+    "score": 53,
+    "commentsCount": 11,
+    "publishedAt": "2026-12-24T15:10:44.842235+00:00"
   },
   {
-    "id": "hn-51022194",
-    "title": "The UK Web Archive: continuing our work behind the scenes",
-    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-    "domain": "bl.uk",
+    "id": "hn-51033885",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "domain": "fermionresearch.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "bl.uk",
-    "score": 48,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-23T15:38:55.360487+00:00"
+    "source": "fermionresearch.com",
+    "score": 535,
+    "commentsCount": 55,
+    "publishedAt": "2026-12-24T15:10:44.925227+00:00"
   },
   {
-    "id": "hn-51019176",
-    "title": "Moonshot Kimi 3.2 Flash",
-    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "domain": "platform.kimi.ai",
+    "id": "hn-51036136",
+    "title": "Sale of Meta glasses banned in the Netherlands",
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+    "domain": "rechtspraak.nl",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "platform.kimi.ai",
-    "score": 317,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-23T15:38:55.472421+00:00"
+    "source": "rechtspraak.nl",
+    "score": 142,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-24T15:10:45.003245+00:00"
   },
   {
-    "id": "hn-51022222",
-    "title": "Companies Race to Make Their Cochlear Implants Invisible",
-    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-    "domain": "spectrum.ieee.org",
+    "id": "hn-51034783",
+    "title": "Samsung moves SmartThings API access behind paywall",
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "domain": "community.smartthings.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "spectrum.ieee.org",
-    "score": 41,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-23T15:38:55.602271+00:00"
+    "source": "community.smartthings.com",
+    "score": 176,
+    "commentsCount": 29,
+    "publishedAt": "2026-12-24T15:10:45.083921+00:00"
+  },
+  {
+    "id": "hn-51025885",
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "domain": "eieio.games",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "eieio.games",
+    "score": 1213,
+    "commentsCount": 69,
+    "publishedAt": "2026-12-24T15:10:45.160412+00:00"
   }
 ];
