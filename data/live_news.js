@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-25T15:16:51.421449+00:00
+ * Last Updated: 2026-12-25T15:35:21.778064+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,25 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "grugbrain.dev",
-    "score": 198,
-    "commentsCount": 24,
-    "publishedAt": "2026-12-25T15:16:50.406226+00:00"
-  },
-  {
-    "id": "hn-51049178",
-    "title": "Ruby 4.1.0 Released",
-    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "domain": "ruby-lang.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "ruby-lang.org",
-    "score": 109,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-25T15:16:50.497438+00:00"
+    "score": 235,
+    "commentsCount": 28,
+    "publishedAt": "2026-12-25T15:35:21.033182+00:00"
   },
   {
     "id": "hn-51050196",
@@ -47,9 +31,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "discourse.nixos.org",
-    "score": 17,
-    "commentsCount": 0,
-    "publishedAt": "2026-12-25T15:16:50.699429+00:00"
+    "score": 57,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-25T15:35:21.130436+00:00"
+  },
+  {
+    "id": "hn-51049178",
+    "title": "Ruby 4.1.0 Released",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "domain": "ruby-lang.org",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "ruby-lang.org",
+    "score": 120,
+    "commentsCount": 9,
+    "publishedAt": "2026-12-25T15:35:21.227312+00:00"
   },
   {
     "id": "hn-51048325",
@@ -63,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "japan.kfc.co.jp",
-    "score": 103,
-    "commentsCount": 11,
-    "publishedAt": "2026-12-25T15:16:50.874258+00:00"
+    "score": 113,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-25T15:35:21.321726+00:00"
   },
   {
     "id": "hn-51048937",
@@ -79,9 +79,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 328,
-    "commentsCount": 46,
-    "publishedAt": "2026-12-25T15:16:51.054960+00:00"
+    "score": 369,
+    "commentsCount": 50,
+    "publishedAt": "2026-12-25T15:35:21.461678+00:00"
   },
   {
     "id": "hn-51027595",
@@ -95,9 +95,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "semafor.com",
-    "score": 1779,
+    "score": 1790,
     "commentsCount": 76,
-    "publishedAt": "2026-12-25T15:16:51.169777+00:00"
+    "publishedAt": "2026-12-25T15:35:21.554979+00:00"
+  },
+  {
+    "id": "hn-51049653",
+    "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+    "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+    "domain": "codewithrails.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "codewithrails.com",
+    "score": 11,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-25T15:35:21.688829+00:00"
   },
   {
     "id": "hn-50991550",
@@ -111,24 +127,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "gist.github.com",
-    "score": 1286,
+    "score": 1292,
     "commentsCount": 76,
-    "publishedAt": "2026-12-25T15:16:51.309394+00:00"
-  },
-  {
-    "id": "hn-51046440",
-    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "domain": "twitter.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "twitter.com",
-    "score": 1109,
-    "commentsCount": 106,
-    "publishedAt": "2026-12-25T15:16:51.421121+00:00"
+    "publishedAt": "2026-12-25T15:35:21.777724+00:00"
   }
 ];
