@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-26T14:30:06.165168+00:00
+ * Last Updated: 2026-12-26T14:47:21.873268+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "namios.dev",
-    "score": 82,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-26T14:30:05.547014+00:00"
+    "score": 100,
+    "commentsCount": 24,
+    "publishedAt": "2026-12-26T14:47:20.995929+00:00"
   },
   {
     "id": "hn-51059526",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 126,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-26T14:30:05.638805+00:00"
+    "score": 129,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-26T14:47:21.135733+00:00"
   },
   {
     "id": "hn-51060623",
@@ -47,9 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 72,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-26T14:30:05.816394+00:00"
+    "score": 97,
+    "commentsCount": 14,
+    "publishedAt": "2026-12-26T14:47:21.263607+00:00"
   },
   {
     "id": "hn-51052051",
@@ -63,9 +63,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "freenet.org",
-    "score": 1271,
-    "commentsCount": 93,
-    "publishedAt": "2026-12-26T14:30:05.900520+00:00"
+    "score": 1277,
+    "commentsCount": 95,
+    "publishedAt": "2026-12-26T14:47:21.391247+00:00"
   },
   {
     "id": "hn-51054158",
@@ -79,8 +79,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "highcaffeinecontent.com",
-    "score": 661,
-    "commentsCount": 80,
-    "publishedAt": "2026-12-26T14:30:06.068286+00:00"
+    "score": 678,
+    "commentsCount": 84,
+    "publishedAt": "2026-12-26T14:47:21.733870+00:00"
+  },
+  {
+    "id": "hn-51060935",
+    "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+    "domain": "us.forums.blizzard.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "us.forums.blizzard.com",
+    "score": 35,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-26T14:47:21.872908+00:00"
   }
 ];
