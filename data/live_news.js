@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-27T14:54:19.971007+00:00
+ * Last Updated: 2026-12-27T15:13:21.748101+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "eprint.iacr.org",
-    "score": 219,
+    "score": 242,
     "commentsCount": 25,
-    "publishedAt": "2026-12-27T14:54:19.118054+00:00"
+    "publishedAt": "2026-12-27T15:13:20.958397+00:00"
   },
   {
     "id": "hn-51072336",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "asahilinux.org",
-    "score": 193,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-27T14:54:19.243464+00:00"
+    "score": 205,
+    "commentsCount": 17,
+    "publishedAt": "2026-12-27T15:13:21.070905+00:00"
   },
   {
     "id": "hn-51073734",
@@ -47,25 +47,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "tinyapps.org",
-    "score": 12,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-27T14:54:19.355720+00:00"
+    "score": 31,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-27T15:13:21.181965+00:00"
   },
   {
-    "id": "hn-51071146",
-    "title": "Dav1d 1.6.0 Concorde",
-    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "domain": "jbkempf.com",
-    "category": "Technology",
+    "id": "hn-51073598",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "domain": "epoch.ai",
+    "category": "AI & ML",
     "tags": [
-      "Technology",
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "jbkempf.com",
-    "score": 195,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-27T14:54:19.471763+00:00"
+    "source": "epoch.ai",
+    "score": 13,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-27T15:13:21.301624+00:00"
   },
   {
     "id": "hn-51035710",
@@ -79,25 +79,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "sylvestre.dev",
-    "score": 121,
-    "commentsCount": 16,
-    "publishedAt": "2026-12-27T14:54:19.591505+00:00"
+    "score": 139,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-27T15:13:21.411860+00:00"
   },
   {
-    "id": "hn-51036693",
-    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-    "url": "https://github.com/LewisOrton/tailremote",
-    "domain": "github.com",
-    "category": "AI & ML",
+    "id": "hn-51071146",
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "domain": "jbkempf.com",
+    "category": "Technology",
     "tags": [
-      "AI & ML",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 13,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-27T14:54:19.717719+00:00"
+    "source": "jbkempf.com",
+    "score": 200,
+    "commentsCount": 12,
+    "publishedAt": "2026-12-27T15:13:21.527255+00:00"
   },
   {
     "id": "hn-51072509",
@@ -111,24 +111,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "unwall.app",
-    "score": 64,
+    "score": 81,
     "commentsCount": 12,
-    "publishedAt": "2026-12-27T14:54:19.830956+00:00"
+    "publishedAt": "2026-12-27T15:13:21.646337+00:00"
   },
   {
-    "id": "hn-51065904",
-    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "domain": "media.mit.edu",
-    "category": "APPs",
+    "id": "hn-51074534",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "domain": "deepmind.google",
+    "category": "Technology",
     "tags": [
-      "APPs",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "media.mit.edu",
-    "score": 441,
-    "commentsCount": 16,
-    "publishedAt": "2026-12-27T14:54:19.970651+00:00"
+    "source": "deepmind.google",
+    "score": 3,
+    "commentsCount": 0,
+    "publishedAt": "2026-12-27T15:13:21.747733+00:00"
   }
 ];
