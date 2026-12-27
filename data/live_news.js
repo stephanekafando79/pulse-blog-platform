@@ -1,28 +1,44 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-26T14:47:21.873268+00:00
+ * Last Updated: 2026-12-27T05:08:29.785316+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51060641",
-    "title": "Simpler, Faster, Alternative to Nix",
-    "url": "https://namios.dev/#",
-    "domain": "namios.dev",
-    "category": "Technology",
+    "id": "hn-51062875",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "domain": "epoch.ai",
+    "category": "APPs",
     "tags": [
-      "Technology",
+      "APPs",
       "Breaking",
       "TechNews"
     ],
-    "source": "namios.dev",
-    "score": 100,
-    "commentsCount": 24,
-    "publishedAt": "2026-12-26T14:47:20.995929+00:00"
+    "source": "epoch.ai",
+    "score": 893,
+    "commentsCount": 80,
+    "publishedAt": "2026-12-27T05:08:29.297822+00:00"
   },
   {
-    "id": "hn-51059526",
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "id": "hn-51065904",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "domain": "media.mit.edu",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "media.mit.edu",
+    "score": 111,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-27T05:08:29.366119+00:00"
+  },
+  {
+    "id": "hn-51069516",
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
     "domain": "github.com",
     "category": "Technology",
     "tags": [
@@ -31,72 +47,72 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 129,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-26T14:47:21.135733+00:00"
+    "score": 34,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-27T05:08:29.436372+00:00"
   },
   {
-    "id": "hn-51060623",
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-    "domain": "twitter.com",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "twitter.com",
-    "score": 97,
-    "commentsCount": 14,
-    "publishedAt": "2026-12-26T14:47:21.263607+00:00"
-  },
-  {
-    "id": "hn-51052051",
-    "title": "Freenet 1.0",
-    "url": "https://freenet.org/about/news/freenet-1-0/",
-    "domain": "freenet.org",
+    "id": "hn-51069573",
+    "title": "Show HN: An ESP32 Car Gauge",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "domain": "github.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "freenet.org",
-    "score": 1277,
-    "commentsCount": 95,
-    "publishedAt": "2026-12-26T14:47:21.391247+00:00"
-  },
-  {
-    "id": "hn-51054158",
-    "title": "End of an Era",
-    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-    "domain": "highcaffeinecontent.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "highcaffeinecontent.com",
-    "score": 678,
-    "commentsCount": 84,
-    "publishedAt": "2026-12-26T14:47:21.733870+00:00"
-  },
-  {
-    "id": "hn-51060935",
-    "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-    "domain": "us.forums.blizzard.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "us.forums.blizzard.com",
-    "score": 35,
+    "source": "github.com",
+    "score": 33,
     "commentsCount": 5,
-    "publishedAt": "2026-12-26T14:47:21.872908+00:00"
+    "publishedAt": "2026-12-27T05:08:29.568264+00:00"
+  },
+  {
+    "id": "hn-51066416",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "domain": "ukpirateradio.co.uk",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "ukpirateradio.co.uk",
+    "score": 158,
+    "commentsCount": 18,
+    "publishedAt": "2026-12-27T05:08:29.632682+00:00"
+  },
+  {
+    "id": "hn-51066798",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "domain": "lesswrong.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "lesswrong.com",
+    "score": 141,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-27T05:08:29.714505+00:00"
+  },
+  {
+    "id": "hn-51070087",
+    "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "domain": "bsos.umd.edu",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "bsos.umd.edu",
+    "score": 7,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-27T05:08:29.784906+00:00"
   }
 ];
