@@ -1,134 +1,134 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-27T15:13:21.748101+00:00
+ * Last Updated: 2026-12-28T18:15:09.561506+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51072633",
-    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-    "url": "https://eprint.iacr.org/2026/3595",
-    "domain": "eprint.iacr.org",
+    "id": "hn-51090336",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "domain": "github.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "eprint.iacr.org",
-    "score": 242,
-    "commentsCount": 25,
-    "publishedAt": "2026-12-27T15:13:20.958397+00:00"
+    "source": "github.com",
+    "score": 167,
+    "commentsCount": 19,
+    "publishedAt": "2026-12-28T18:15:08.625598+00:00"
   },
   {
-    "id": "hn-51072336",
-    "title": "Asahi Linux Progress Linux 7.4",
-    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "domain": "asahilinux.org",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "asahilinux.org",
-    "score": 205,
-    "commentsCount": 17,
-    "publishedAt": "2026-12-27T15:13:21.070905+00:00"
-  },
-  {
-    "id": "hn-51073734",
-    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "url": "https://tinyapps.org/",
-    "domain": "tinyapps.org",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "tinyapps.org",
-    "score": 31,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-27T15:13:21.181965+00:00"
-  },
-  {
-    "id": "hn-51073598",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "domain": "epoch.ai",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "epoch.ai",
-    "score": 13,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-27T15:13:21.301624+00:00"
-  },
-  {
-    "id": "hn-51035710",
-    "title": "I spent 4 days trying to fake a human mouse",
-    "url": "https://sylvestre.dev/blog/human-mouse-movement",
-    "domain": "sylvestre.dev",
+    "id": "hn-51087429",
+    "title": "OpenSSH 10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "domain": "openssh.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "sylvestre.dev",
-    "score": 139,
+    "source": "openssh.org",
+    "score": 359,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-28T18:15:08.807487+00:00"
+  },
+  {
+    "id": "hn-51090466",
+    "title": "Major Breach of Ansible's Official Registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "domain": "lava.security",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "lava.security",
+    "score": 44,
+    "commentsCount": 2,
+    "publishedAt": "2026-12-28T18:15:08.981047+00:00"
+  },
+  {
+    "id": "hn-51086990",
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "domain": "events.ccc.de",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "events.ccc.de",
+    "score": 172,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-28T18:15:09.093467+00:00"
+  },
+  {
+    "id": "hn-51086611",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "domain": "twitter.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "twitter.com",
+    "score": 1115,
+    "commentsCount": 78,
+    "publishedAt": "2026-12-28T18:15:09.215885+00:00"
+  },
+  {
+    "id": "hn-51036649",
+    "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "domain": "nytimes.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "nytimes.com",
+    "score": 104,
     "commentsCount": 20,
-    "publishedAt": "2026-12-27T15:13:21.411860+00:00"
+    "publishedAt": "2026-12-28T18:15:09.336415+00:00"
   },
   {
-    "id": "hn-51071146",
-    "title": "Dav1d 1.6.0 Concorde",
-    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "domain": "jbkempf.com",
+    "id": "hn-51089265",
+    "title": "QBasically",
+    "url": "https://www.qbasically.com/",
+    "domain": "qbasically.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "jbkempf.com",
-    "score": 200,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-27T15:13:21.527255+00:00"
+    "source": "qbasically.com",
+    "score": 85,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-28T18:15:09.447254+00:00"
   },
   {
-    "id": "hn-51072509",
-    "title": "He was one of the World's most wanted men. So he bought a west African country",
-    "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-    "domain": "unwall.app",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "unwall.app",
-    "score": 81,
-    "commentsCount": 12,
-    "publishedAt": "2026-12-27T15:13:21.646337+00:00"
-  },
-  {
-    "id": "hn-51074534",
-    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "domain": "deepmind.google",
+    "id": "hn-51089303",
+    "title": "Magic the Gathering and D&D staff have unionized",
+    "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+    "domain": "wargamer.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "deepmind.google",
-    "score": 3,
-    "commentsCount": 0,
-    "publishedAt": "2026-12-27T15:13:21.747733+00:00"
+    "source": "wargamer.com",
+    "score": 202,
+    "commentsCount": 13,
+    "publishedAt": "2026-12-28T18:15:09.558576+00:00"
   }
 ];
