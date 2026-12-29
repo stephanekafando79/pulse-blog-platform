@@ -1,76 +1,92 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-28T18:48:59.976578+00:00
+ * Last Updated: 2026-12-29T16:01:50.781478+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51090336",
-    "title": "Claymation with Three.js",
-    "url": "https://github.com/fournarin/claymation",
-    "domain": "github.com",
+    "id": "hn-51104011",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "domain": "blog.google",
     "category": "Technology",
     "tags": [
       "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "blog.google",
+    "score": 477,
+    "commentsCount": 93,
+    "publishedAt": "2026-12-29T16:01:49.771504+00:00"
+  },
+  {
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "domain": "notebookcheck.net",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "notebookcheck.net",
+    "score": 421,
+    "commentsCount": 55,
+    "publishedAt": "2026-12-29T16:01:50.009607+00:00"
+  },
+  {
+    "id": "hn-51103319",
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "url": "https://github.com/constantterm/gln/tree/main",
+    "domain": "github.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
       "Breaking",
       "TechNews"
     ],
     "source": "github.com",
-    "score": 239,
-    "commentsCount": 23,
-    "publishedAt": "2026-12-28T18:48:59.298476+00:00"
-  },
-  {
-    "id": "hn-51090466",
-    "title": "Major breach of Ansible's official registry",
-    "url": "https://lava.security/blog/ansible-galaxy-compromise",
-    "domain": "lava.security",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "lava.security",
-    "score": 107,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-28T18:48:59.393884+00:00"
-  },
-  {
-    "id": "hn-51087429",
-    "title": "OpenSSH 10.7",
-    "url": "https://www.openssh.org/releasenotes.html",
-    "domain": "openssh.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "openssh.org",
-    "score": 386,
-    "commentsCount": 22,
-    "publishedAt": "2026-12-28T18:48:59.488797+00:00"
-  },
-  {
-    "id": "hn-51086990",
-    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-    "domain": "events.ccc.de",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "events.ccc.de",
-    "score": 193,
+    "score": 121,
     "commentsCount": 8,
-    "publishedAt": "2026-12-28T18:48:59.576402+00:00"
+    "publishedAt": "2026-12-29T16:01:50.280652+00:00"
   },
   {
-    "id": "hn-51086611",
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "id": "hn-51104266",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "domain": "kantiai.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "kantiai.com",
+    "score": 60,
+    "commentsCount": 18,
+    "publishedAt": "2026-12-29T16:01:50.375959+00:00"
+  },
+  {
+    "id": "hn-51105330",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "domain": "github.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 8,
+    "commentsCount": 1,
+    "publishedAt": "2026-12-29T16:01:50.474325+00:00"
+  },
+  {
+    "id": "hn-51104148",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "domain": "twitter.com",
     "category": "Technology",
     "tags": [
@@ -79,56 +95,40 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 1216,
-    "commentsCount": 83,
-    "publishedAt": "2026-12-28T18:48:59.664845+00:00"
+    "score": 156,
+    "commentsCount": 33,
+    "publishedAt": "2026-12-29T16:01:50.583842+00:00"
   },
   {
-    "id": "hn-51036649",
-    "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-    "domain": "nytimes.com",
+    "id": "hn-51063549",
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "domain": "thinkingmachines.ai",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "nytimes.com",
-    "score": 118,
-    "commentsCount": 21,
-    "publishedAt": "2026-12-28T18:48:59.775101+00:00"
+    "source": "thinkingmachines.ai",
+    "score": 95,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-29T16:01:50.684195+00:00"
   },
   {
-    "id": "hn-51089265",
-    "title": "QBasically",
-    "url": "https://www.qbasically.com/",
-    "domain": "qbasically.com",
-    "category": "Technology",
+    "id": "hn-51101836",
+    "title": "Those times the US military tried to shoot down the planet Venus",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "domain": "news.txst.edu",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "qbasically.com",
-    "score": 99,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-28T18:48:59.887280+00:00"
-  },
-  {
-    "id": "hn-51081074",
-    "title": "Writing Leads to Thinking",
-    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-    "domain": "historians.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "historians.org",
-    "score": 731,
-    "commentsCount": 70,
-    "publishedAt": "2026-12-28T18:48:59.973514+00:00"
+    "source": "news.txst.edu",
+    "score": 188,
+    "commentsCount": 19,
+    "publishedAt": "2026-12-29T16:01:50.781205+00:00"
   }
 ];
