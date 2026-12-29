@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-29T16:01:50.781478+00:00
+ * Last Updated: 2026-12-29T16:20:46.649664+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "blog.google",
-    "score": 477,
-    "commentsCount": 93,
-    "publishedAt": "2026-12-29T16:01:49.771504+00:00"
+    "score": 552,
+    "commentsCount": 103,
+    "publishedAt": "2026-12-29T16:20:45.822246+00:00"
   },
   {
     "id": "hn-51102198",
@@ -31,41 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "notebookcheck.net",
-    "score": 421,
-    "commentsCount": 55,
-    "publishedAt": "2026-12-29T16:01:50.009607+00:00"
-  },
-  {
-    "id": "hn-51103319",
-    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-    "url": "https://github.com/constantterm/gln/tree/main",
-    "domain": "github.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 121,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-29T16:01:50.280652+00:00"
-  },
-  {
-    "id": "hn-51104266",
-    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "url": "https://kantiai.com/",
-    "domain": "kantiai.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "kantiai.com",
-    "score": 60,
-    "commentsCount": 18,
-    "publishedAt": "2026-12-29T16:01:50.375959+00:00"
+    "score": 440,
+    "commentsCount": 56,
+    "publishedAt": "2026-12-29T16:20:45.945571+00:00"
   },
   {
     "id": "hn-51105330",
@@ -79,9 +47,41 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 8,
-    "commentsCount": 1,
-    "publishedAt": "2026-12-29T16:01:50.474325+00:00"
+    "score": 34,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-29T16:20:46.042293+00:00"
+  },
+  {
+    "id": "hn-51103319",
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "url": "https://github.com/constantterm/gln/tree/main",
+    "domain": "github.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "github.com",
+    "score": 138,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-29T16:20:46.169265+00:00"
+  },
+  {
+    "id": "hn-51104266",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "domain": "kantiai.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "kantiai.com",
+    "score": 76,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-29T16:20:46.299232+00:00"
   },
   {
     "id": "hn-51104148",
@@ -95,9 +95,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "twitter.com",
-    "score": 156,
-    "commentsCount": 33,
-    "publishedAt": "2026-12-29T16:01:50.583842+00:00"
+    "score": 214,
+    "commentsCount": 39,
+    "publishedAt": "2026-12-29T16:20:46.428221+00:00"
   },
   {
     "id": "hn-51063549",
@@ -111,9 +111,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "thinkingmachines.ai",
-    "score": 95,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-29T16:01:50.684195+00:00"
+    "score": 103,
+    "commentsCount": 9,
+    "publishedAt": "2026-12-29T16:20:46.520840+00:00"
   },
   {
     "id": "hn-51101836",
@@ -127,8 +127,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "news.txst.edu",
-    "score": 188,
+    "score": 193,
     "commentsCount": 19,
-    "publishedAt": "2026-12-29T16:01:50.781205+00:00"
+    "publishedAt": "2026-12-29T16:20:46.649300+00:00"
   }
 ];
