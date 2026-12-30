@@ -1,130 +1,98 @@
 [
   {
-    "id": "hn-51104011",
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "domain": "blog.google",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "blog.google",
-    "score": 552,
-    "commentsCount": 103,
-    "publishedAt": "2026-12-29T16:20:45.822246+00:00"
-  },
-  {
-    "id": "hn-51102198",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "domain": "notebookcheck.net",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "notebookcheck.net",
-    "score": 440,
-    "commentsCount": 56,
-    "publishedAt": "2026-12-29T16:20:45.945571+00:00"
-  },
-  {
-    "id": "hn-51105330",
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "url": "https://github.com/simeronAI/marlin",
-    "domain": "github.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 34,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-29T16:20:46.042293+00:00"
-  },
-  {
-    "id": "hn-51103319",
-    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-    "url": "https://github.com/constantterm/gln/tree/main",
-    "domain": "github.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "github.com",
-    "score": 138,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-29T16:20:46.169265+00:00"
-  },
-  {
-    "id": "hn-51104266",
-    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "url": "https://kantiai.com/",
-    "domain": "kantiai.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "kantiai.com",
-    "score": 76,
-    "commentsCount": 21,
-    "publishedAt": "2026-12-29T16:20:46.299232+00:00"
-  },
-  {
-    "id": "hn-51104148",
-    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-    "domain": "twitter.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "twitter.com",
-    "score": 214,
-    "commentsCount": 39,
-    "publishedAt": "2026-12-29T16:20:46.428221+00:00"
-  },
-  {
-    "id": "hn-51063549",
-    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-    "domain": "thinkingmachines.ai",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "thinkingmachines.ai",
-    "score": 103,
-    "commentsCount": 9,
-    "publishedAt": "2026-12-29T16:20:46.520840+00:00"
-  },
-  {
-    "id": "hn-51101836",
-    "title": "Those times the US military tried to shoot down the planet Venus",
-    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-    "domain": "news.txst.edu",
+    "id": "hn-51117176",
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "domain": "adriankrebs.ch",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "news.txst.edu",
-    "score": 193,
-    "commentsCount": 19,
-    "publishedAt": "2026-12-29T16:20:46.649300+00:00"
+    "source": "adriankrebs.ch",
+    "score": 209,
+    "commentsCount": 44,
+    "publishedAt": "2026-12-30T15:37:38.832645+00:00"
+  },
+  {
+    "id": "hn-51118740",
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "domain": "media.ccc.de",
+    "category": "APPs",
+    "tags": [
+      "APPs",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "media.ccc.de",
+    "score": 42,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-30T15:37:38.899609+00:00"
+  },
+  {
+    "id": "hn-51109070",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "domain": "wakefield.co",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "wakefield.co",
+    "score": 1280,
+    "commentsCount": 61,
+    "publishedAt": "2026-12-30T15:37:38.973789+00:00"
+  },
+  {
+    "id": "hn-51119282",
+    "title": "Debunking the cats vs. snakes response time myth",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "domain": "reptilis.net",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "reptilis.net",
+    "score": 16,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-30T15:37:39.064862+00:00"
+  },
+  {
+    "id": "hn-51077779",
+    "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+    "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "domain": "nytimes.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "nytimes.com",
+    "score": 61,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-30T15:37:39.134278+00:00"
+  },
+  {
+    "id": "hn-51115843",
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "domain": "arxiv.org",
+    "category": "Dev & Cloud",
+    "tags": [
+      "Dev & Cloud",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "arxiv.org",
+    "score": 138,
+    "commentsCount": 8,
+    "publishedAt": "2026-12-30T15:37:39.279189+00:00"
   }
 ]
