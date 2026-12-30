@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-30T15:37:39.279665+00:00
+ * Last Updated: 2026-12-30T15:55:18.997760+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "adriankrebs.ch",
-    "score": 209,
-    "commentsCount": 44,
-    "publishedAt": "2026-12-30T15:37:38.832645+00:00"
+    "score": 223,
+    "commentsCount": 47,
+    "publishedAt": "2026-12-30T15:55:18.225145+00:00"
   },
   {
     "id": "hn-51118740",
@@ -31,25 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "media.ccc.de",
-    "score": 42,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-30T15:37:38.899609+00:00"
-  },
-  {
-    "id": "hn-51109070",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "domain": "wakefield.co",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "wakefield.co",
-    "score": 1280,
-    "commentsCount": 61,
-    "publishedAt": "2026-12-30T15:37:38.973789+00:00"
+    "score": 52,
+    "commentsCount": 7,
+    "publishedAt": "2026-12-30T15:55:18.350516+00:00"
   },
   {
     "id": "hn-51119282",
@@ -63,9 +47,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "reptilis.net",
-    "score": 16,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-30T15:37:39.064862+00:00"
+    "score": 28,
+    "commentsCount": 6,
+    "publishedAt": "2026-12-30T15:55:18.537375+00:00"
+  },
+  {
+    "id": "hn-51109070",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "domain": "wakefield.co",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "wakefield.co",
+    "score": 1289,
+    "commentsCount": 61,
+    "publishedAt": "2026-12-30T15:55:18.643822+00:00"
   },
   {
     "id": "hn-51077779",
@@ -79,24 +79,24 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "nytimes.com",
-    "score": 61,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-30T15:37:39.134278+00:00"
+    "score": 67,
+    "commentsCount": 7,
+    "publishedAt": "2026-12-30T15:55:18.774281+00:00"
   },
   {
-    "id": "hn-51115843",
-    "title": "A fast, formally verified, and trustworthy Wasm compiler",
-    "url": "https://arxiv.org/abs/2612.42643",
-    "domain": "arxiv.org",
-    "category": "Dev & Cloud",
+    "id": "hn-51104448",
+    "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+    "url": "https://github.com/xorvoid/sectorc",
+    "domain": "github.com",
+    "category": "Technology",
     "tags": [
-      "Dev & Cloud",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "arxiv.org",
-    "score": 138,
-    "commentsCount": 8,
-    "publishedAt": "2026-12-30T15:37:39.279189+00:00"
+    "source": "github.com",
+    "score": 19,
+    "commentsCount": 4,
+    "publishedAt": "2026-12-30T15:55:18.890942+00:00"
   }
 ];
