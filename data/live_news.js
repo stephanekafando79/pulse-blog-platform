@@ -1,92 +1,28 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-30T15:55:18.997760+00:00
+ * Last Updated: 2026-12-31T15:50:15.349308+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51117176",
-    "title": "Show HN: Websites that closed for the holidays for security reasons",
-    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-    "domain": "adriankrebs.ch",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "adriankrebs.ch",
-    "score": 223,
-    "commentsCount": 47,
-    "publishedAt": "2026-12-30T15:55:18.225145+00:00"
-  },
-  {
-    "id": "hn-51118740",
-    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-    "domain": "media.ccc.de",
-    "category": "APPs",
-    "tags": [
-      "APPs",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "media.ccc.de",
-    "score": 52,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-30T15:55:18.350516+00:00"
-  },
-  {
-    "id": "hn-51119282",
-    "title": "Debunking the cats vs. snakes response time myth",
-    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-    "domain": "reptilis.net",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "reptilis.net",
-    "score": 28,
-    "commentsCount": 6,
-    "publishedAt": "2026-12-30T15:55:18.537375+00:00"
-  },
-  {
-    "id": "hn-51109070",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "domain": "wakefield.co",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "wakefield.co",
-    "score": 1289,
-    "commentsCount": 61,
-    "publishedAt": "2026-12-30T15:55:18.643822+00:00"
-  },
-  {
-    "id": "hn-51077779",
-    "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-    "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-    "domain": "nytimes.com",
+    "id": "hn-51133672",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "domain": "mooth.ai",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "nytimes.com",
-    "score": 67,
-    "commentsCount": 7,
-    "publishedAt": "2026-12-30T15:55:18.774281+00:00"
+    "source": "mooth.ai",
+    "score": 201,
+    "commentsCount": 26,
+    "publishedAt": "2026-12-31T15:50:14.391329+00:00"
   },
   {
-    "id": "hn-51104448",
-    "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-    "url": "https://github.com/xorvoid/sectorc",
+    "id": "hn-51130170",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "domain": "github.com",
     "category": "Technology",
     "tags": [
@@ -95,8 +31,88 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 19,
+    "score": 949,
+    "commentsCount": 77,
+    "publishedAt": "2026-12-31T15:50:14.535916+00:00"
+  },
+  {
+    "id": "hn-51132881",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "domain": "wwws.nightwatchcybersecurity.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "wwws.nightwatchcybersecurity.com",
+    "score": 60,
+    "commentsCount": 15,
+    "publishedAt": "2026-12-31T15:50:14.671963+00:00"
+  },
+  {
+    "id": "hn-51119503",
+    "title": "JD.com to train 100k engineers to run robots remotely",
+    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+    "domain": "heavytechasia.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "heavytechasia.com",
+    "score": 40,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-31T15:50:14.804248+00:00"
+  },
+  {
+    "id": "hn-51133521",
+    "title": "Home Assistant, beyond the light switch",
+    "url": "https://dr-knz.net/ha/",
+    "domain": "dr-knz.net",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "dr-knz.net",
+    "score": 27,
+    "commentsCount": 3,
+    "publishedAt": "2026-12-31T15:50:14.939297+00:00"
+  },
+  {
+    "id": "hn-51131787",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "domain": "2026-12-29",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "2026-12-29",
+    "score": 117,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-31T15:50:15.073937+00:00"
+  },
+  {
+    "id": "hn-51133629",
+    "title": "Niri 26.12 Released",
+    "url": "https://lwn.net/Articles/1117144/",
+    "domain": "lwn.net",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "lwn.net",
+    "score": 21,
     "commentsCount": 4,
-    "publishedAt": "2026-12-30T15:55:18.890942+00:00"
+    "publishedAt": "2026-12-31T15:50:15.348910+00:00"
   }
 ];
