@@ -1,6 +1,6 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2026-12-31T15:50:15.349308+00:00
+ * Last Updated: 2026-12-31T16:10:24.678614+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
@@ -15,9 +15,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "mooth.ai",
-    "score": 201,
-    "commentsCount": 26,
-    "publishedAt": "2026-12-31T15:50:14.391329+00:00"
+    "score": 297,
+    "commentsCount": 35,
+    "publishedAt": "2026-12-31T16:10:23.785276+00:00"
   },
   {
     "id": "hn-51130170",
@@ -31,9 +31,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "github.com",
-    "score": 949,
-    "commentsCount": 77,
-    "publishedAt": "2026-12-31T15:50:14.535916+00:00"
+    "score": 980,
+    "commentsCount": 78,
+    "publishedAt": "2026-12-31T16:10:23.931450+00:00"
   },
   {
     "id": "hn-51132881",
@@ -47,57 +47,9 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "wwws.nightwatchcybersecurity.com",
-    "score": 60,
-    "commentsCount": 15,
-    "publishedAt": "2026-12-31T15:50:14.671963+00:00"
-  },
-  {
-    "id": "hn-51119503",
-    "title": "JD.com to train 100k engineers to run robots remotely",
-    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-    "domain": "heavytechasia.com",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "heavytechasia.com",
-    "score": 40,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-31T15:50:14.804248+00:00"
-  },
-  {
-    "id": "hn-51133521",
-    "title": "Home Assistant, beyond the light switch",
-    "url": "https://dr-knz.net/ha/",
-    "domain": "dr-knz.net",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "dr-knz.net",
-    "score": 27,
-    "commentsCount": 3,
-    "publishedAt": "2026-12-31T15:50:14.939297+00:00"
-  },
-  {
-    "id": "hn-51131787",
-    "title": "Performance Prompts",
-    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "domain": "2026-12-29",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "2026-12-29",
-    "score": 117,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-31T15:50:15.073937+00:00"
+    "score": 74,
+    "commentsCount": 21,
+    "publishedAt": "2026-12-31T16:10:24.056041+00:00"
   },
   {
     "id": "hn-51133629",
@@ -111,8 +63,56 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "lwn.net",
+    "score": 35,
+    "commentsCount": 5,
+    "publishedAt": "2026-12-31T16:10:24.208789+00:00"
+  },
+  {
+    "id": "hn-51119503",
+    "title": "JD.com to train 100k engineers to run robots remotely",
+    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+    "domain": "heavytechasia.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "heavytechasia.com",
+    "score": 50,
+    "commentsCount": 10,
+    "publishedAt": "2026-12-31T16:10:24.350401+00:00"
+  },
+  {
+    "id": "hn-51131787",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "domain": "2026-12-29",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "2026-12-29",
+    "score": 126,
+    "commentsCount": 20,
+    "publishedAt": "2026-12-31T16:10:24.485677+00:00"
+  },
+  {
+    "id": "hn-51103500",
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "domain": "petapixel.com",
+    "category": "AI & ML",
+    "tags": [
+      "AI & ML",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "petapixel.com",
     "score": 21,
-    "commentsCount": 4,
-    "publishedAt": "2026-12-31T15:50:15.348910+00:00"
+    "commentsCount": 5,
+    "publishedAt": "2026-12-31T16:10:24.678151+00:00"
   }
 ];
