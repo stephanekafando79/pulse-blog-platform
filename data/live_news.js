@@ -1,24 +1,8 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2027-01-01T16:10:23.127556+00:00
+ * Last Updated: 2027-01-01T16:29:46.233167+00:00
  */
 window.PULSE_LIVE_NEWS = [
-  {
-    "id": "hn-51146184",
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "domain": "charemza.name",
-    "category": "OS",
-    "tags": [
-      "OS",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "charemza.name",
-    "score": 403,
-    "commentsCount": 35,
-    "publishedAt": "2027-01-01T16:10:22.559840+00:00"
-  },
   {
     "id": "hn-51147543",
     "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
@@ -31,25 +15,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "thereader.mitpress.mit.edu",
-    "score": 76,
-    "commentsCount": 10,
-    "publishedAt": "2027-01-01T16:10:22.643319+00:00"
+    "score": 115,
+    "commentsCount": 16,
+    "publishedAt": "2027-01-01T16:29:45.633392+00:00"
   },
   {
-    "id": "hn-51143884",
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "url": "https://github.com/openai/codex/issues/71902",
-    "domain": "github.com",
-    "category": "Technology",
+    "id": "hn-51146184",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "domain": "charemza.name",
+    "category": "OS",
     "tags": [
-      "Technology",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 855,
-    "commentsCount": 72,
-    "publishedAt": "2027-01-01T16:10:22.721156+00:00"
+    "source": "charemza.name",
+    "score": 438,
+    "commentsCount": 37,
+    "publishedAt": "2027-01-01T16:29:45.712372+00:00"
   },
   {
     "id": "hn-51147905",
@@ -63,25 +47,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "timjansen.id",
-    "score": 24,
-    "commentsCount": 8,
-    "publishedAt": "2027-01-01T16:10:22.797673+00:00"
+    "score": 51,
+    "commentsCount": 15,
+    "publishedAt": "2027-01-01T16:29:45.811696+00:00"
   },
   {
-    "id": "hn-51137492",
-    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-    "url": "https://thelastshelf.org/",
-    "domain": "thelastshelf.org",
+    "id": "hn-51143884",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "domain": "github.com",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "thelastshelf.org",
-    "score": 860,
-    "commentsCount": 36,
-    "publishedAt": "2027-01-01T16:10:22.878219+00:00"
+    "source": "github.com",
+    "score": 881,
+    "commentsCount": 73,
+    "publishedAt": "2027-01-01T16:29:45.909450+00:00"
   },
   {
     "id": "hn-51147592",
@@ -95,9 +79,25 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "standardebooks.org",
-    "score": 21,
-    "commentsCount": 4,
-    "publishedAt": "2027-01-01T16:10:22.969565+00:00"
+    "score": 37,
+    "commentsCount": 6,
+    "publishedAt": "2027-01-01T16:29:45.991942+00:00"
+  },
+  {
+    "id": "hn-51137492",
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
+    "domain": "thelastshelf.org",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "thelastshelf.org",
+    "score": 880,
+    "commentsCount": 36,
+    "publishedAt": "2027-01-01T16:29:46.070349+00:00"
   },
   {
     "id": "hn-51143406",
@@ -111,8 +111,8 @@ window.PULSE_LIVE_NEWS = [
       "TechNews"
     ],
     "source": "floodlightnews.org",
-    "score": 406,
+    "score": 429,
     "commentsCount": 26,
-    "publishedAt": "2027-01-01T16:10:23.125405+00:00"
+    "publishedAt": "2027-01-01T16:29:46.154087+00:00"
   }
 ];
