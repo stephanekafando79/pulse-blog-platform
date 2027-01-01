@@ -1,24 +1,40 @@
 [
   {
-    "id": "hn-51133672",
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "domain": "mooth.ai",
+    "id": "hn-51146184",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "domain": "charemza.name",
+    "category": "OS",
+    "tags": [
+      "OS",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "charemza.name",
+    "score": 403,
+    "commentsCount": 35,
+    "publishedAt": "2027-01-01T16:10:22.559840+00:00"
+  },
+  {
+    "id": "hn-51147543",
+    "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "domain": "thereader.mitpress.mit.edu",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "mooth.ai",
-    "score": 297,
-    "commentsCount": 35,
-    "publishedAt": "2026-12-31T16:10:23.785276+00:00"
+    "source": "thereader.mitpress.mit.edu",
+    "score": 76,
+    "commentsCount": 10,
+    "publishedAt": "2027-01-01T16:10:22.643319+00:00"
   },
   {
-    "id": "hn-51130170",
-    "title": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "id": "hn-51143884",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
     "domain": "github.com",
     "category": "Technology",
     "tags": [
@@ -27,88 +43,72 @@
       "TechNews"
     ],
     "source": "github.com",
-    "score": 980,
-    "commentsCount": 78,
-    "publishedAt": "2026-12-31T16:10:23.931450+00:00"
+    "score": 855,
+    "commentsCount": 72,
+    "publishedAt": "2027-01-01T16:10:22.721156+00:00"
   },
   {
-    "id": "hn-51132881",
-    "title": "\"Good Enough\" Local Inference on Mac",
-    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-    "domain": "wwws.nightwatchcybersecurity.com",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "wwws.nightwatchcybersecurity.com",
-    "score": 74,
-    "commentsCount": 21,
-    "publishedAt": "2026-12-31T16:10:24.056041+00:00"
-  },
-  {
-    "id": "hn-51133629",
-    "title": "Niri 26.12 Released",
-    "url": "https://lwn.net/Articles/1117144/",
-    "domain": "lwn.net",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "lwn.net",
-    "score": 35,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-31T16:10:24.208789+00:00"
-  },
-  {
-    "id": "hn-51119503",
-    "title": "JD.com to train 100k engineers to run robots remotely",
-    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-    "domain": "heavytechasia.com",
+    "id": "hn-51147905",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "domain": "timjansen.id",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "heavytechasia.com",
-    "score": 50,
-    "commentsCount": 10,
-    "publishedAt": "2026-12-31T16:10:24.350401+00:00"
+    "source": "timjansen.id",
+    "score": 24,
+    "commentsCount": 8,
+    "publishedAt": "2027-01-01T16:10:22.797673+00:00"
   },
   {
-    "id": "hn-51131787",
-    "title": "Performance Prompts",
-    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "domain": "2026-12-29",
+    "id": "hn-51137492",
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
+    "domain": "thelastshelf.org",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "2026-12-29",
-    "score": 126,
-    "commentsCount": 20,
-    "publishedAt": "2026-12-31T16:10:24.485677+00:00"
+    "source": "thelastshelf.org",
+    "score": 860,
+    "commentsCount": 36,
+    "publishedAt": "2027-01-01T16:10:22.878219+00:00"
   },
   {
-    "id": "hn-51103500",
-    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-    "domain": "petapixel.com",
+    "id": "hn-51147592",
+    "title": "Public Domain Day 2027 in Literature",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "domain": "standardebooks.org",
     "category": "AI & ML",
     "tags": [
       "AI & ML",
       "Breaking",
       "TechNews"
     ],
-    "source": "petapixel.com",
+    "source": "standardebooks.org",
     "score": 21,
-    "commentsCount": 5,
-    "publishedAt": "2026-12-31T16:10:24.678151+00:00"
+    "commentsCount": 4,
+    "publishedAt": "2027-01-01T16:10:22.969565+00:00"
+  },
+  {
+    "id": "hn-51143406",
+    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "domain": "floodlightnews.org",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "floodlightnews.org",
+    "score": 406,
+    "commentsCount": 26,
+    "publishedAt": "2027-01-01T16:10:23.125405+00:00"
   }
 ]
