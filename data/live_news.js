@@ -1,118 +1,118 @@
 /**
  * Pulse Live Tech News Feed
- * Last Updated: 2027-01-01T16:29:46.233167+00:00
+ * Last Updated: 2027-01-02T14:53:59.213697+00:00
  */
 window.PULSE_LIVE_NEWS = [
   {
-    "id": "hn-51147543",
-    "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-    "domain": "thereader.mitpress.mit.edu",
-    "category": "AI & ML",
+    "id": "hn-51159838",
+    "title": "CoMaps release 2026.12.27 – Indoor maps",
+    "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+    "domain": "comaps.app",
+    "category": "Technology",
     "tags": [
-      "AI & ML",
+      "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "thereader.mitpress.mit.edu",
-    "score": 115,
-    "commentsCount": 16,
-    "publishedAt": "2027-01-01T16:29:45.633392+00:00"
+    "source": "comaps.app",
+    "score": 96,
+    "commentsCount": 10,
+    "publishedAt": "2027-01-02T14:53:57.679857+00:00"
   },
   {
-    "id": "hn-51146184",
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "domain": "charemza.name",
+    "id": "hn-51159201",
+    "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+    "url": "https://42-decks.vercel.app/",
+    "domain": "42-decks.vercel.app",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "42-decks.vercel.app",
+    "score": 127,
+    "commentsCount": 23,
+    "publishedAt": "2027-01-02T14:53:57.748406+00:00"
+  },
+  {
+    "id": "hn-51155532",
+    "title": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "domain": "nytimes.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "nytimes.com",
+    "score": 707,
+    "commentsCount": 75,
+    "publishedAt": "2027-01-02T14:53:57.832197+00:00"
+  },
+  {
+    "id": "hn-51156787",
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "domain": "gist.github.com",
+    "category": "Technology",
+    "tags": [
+      "Technology",
+      "Breaking",
+      "TechNews"
+    ],
+    "source": "gist.github.com",
+    "score": 521,
+    "commentsCount": 63,
+    "publishedAt": "2027-01-02T14:53:58.938357+00:00"
+  },
+  {
+    "id": "hn-51157653",
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "url": "https://font.subf.dev/?v=8",
+    "domain": "font.subf.dev",
     "category": "OS",
     "tags": [
       "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "charemza.name",
-    "score": 438,
-    "commentsCount": 37,
-    "publishedAt": "2027-01-01T16:29:45.712372+00:00"
+    "source": "font.subf.dev",
+    "score": 168,
+    "commentsCount": 35,
+    "publishedAt": "2027-01-02T14:53:59.006606+00:00"
   },
   {
-    "id": "hn-51147905",
-    "title": "The frustrations of Show HN in the AI age",
-    "url": "https://timjansen.id/p/feed/post/21",
-    "domain": "timjansen.id",
-    "category": "AI & ML",
-    "tags": [
-      "AI & ML",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "timjansen.id",
-    "score": 51,
-    "commentsCount": 15,
-    "publishedAt": "2027-01-01T16:29:45.811696+00:00"
-  },
-  {
-    "id": "hn-51143884",
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "url": "https://github.com/openai/codex/issues/71902",
-    "domain": "github.com",
+    "id": "hn-51160450",
+    "title": "I don't get the 'Weight-Space Programming' hype",
+    "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+    "domain": "char.lt",
     "category": "Technology",
     "tags": [
       "Technology",
       "Breaking",
       "TechNews"
     ],
-    "source": "github.com",
-    "score": 881,
-    "commentsCount": 73,
-    "publishedAt": "2027-01-01T16:29:45.909450+00:00"
+    "source": "char.lt",
+    "score": 6,
+    "commentsCount": 0,
+    "publishedAt": "2027-01-02T14:53:59.070230+00:00"
   },
   {
-    "id": "hn-51147592",
-    "title": "Public Domain Day 2027 in Literature",
-    "url": "https://standardebooks.org/blog/public-domain-day-2027",
-    "domain": "standardebooks.org",
-    "category": "AI & ML",
+    "id": "hn-51156201",
+    "title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "url": "https://ghost.hack.build",
+    "domain": "ghost.hack.build",
+    "category": "OS",
     "tags": [
-      "AI & ML",
+      "OS",
       "Breaking",
       "TechNews"
     ],
-    "source": "standardebooks.org",
-    "score": 37,
-    "commentsCount": 6,
-    "publishedAt": "2027-01-01T16:29:45.991942+00:00"
-  },
-  {
-    "id": "hn-51137492",
-    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-    "url": "https://thelastshelf.org/",
-    "domain": "thelastshelf.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "thelastshelf.org",
-    "score": 880,
-    "commentsCount": 36,
-    "publishedAt": "2027-01-01T16:29:46.070349+00:00"
-  },
-  {
-    "id": "hn-51143406",
-    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-    "domain": "floodlightnews.org",
-    "category": "Technology",
-    "tags": [
-      "Technology",
-      "Breaking",
-      "TechNews"
-    ],
-    "source": "floodlightnews.org",
-    "score": 429,
+    "source": "ghost.hack.build",
+    "score": 263,
     "commentsCount": 26,
-    "publishedAt": "2027-01-01T16:29:46.154087+00:00"
+    "publishedAt": "2027-01-02T14:53:59.213359+00:00"
   }
 ];
